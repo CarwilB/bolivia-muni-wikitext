@@ -1,0 +1,146 @@
+'''Moro Moro Municipality''' is the third [[Municipalities of Bolivia|municipal section]] of the [[Vallegrande Province]] in the [[Santa Cruz Department]] in [[Bolivia]]. Its municipal seat is Moromoro.
+
+==Government==
+The Mayor of Moro Moro is Yolanda Luna Sánchez Montoya, affiliated with [[Libre (Bolivia)|We are FREE]], who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 71 }}</ref>
+
+Moro Moro has a municipal council with five seats, as do all municipalities with populations up to 15,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Pablo Cossio Gutiérrez || rowspan="2" | [[Libre (Bolivia)|We are FREE (LIBRE)]]
+|-
+| Alternate || ''Gloria Isabel Cabrera Peña''
+|-
+| rowspan="2" | 2 || Member || Emileny García Ferrufino || rowspan="2" | [[Libre (Bolivia)|We are FREE (LIBRE)]]
+|-
+| Alternate || ''Jenry Ávalos Méndez''
+|-
+| rowspan="2" | 3 || Member || Wilma Zurita Nogales || rowspan="2" | [[Patria Alliance|Patria Alliance (Unity for the Homeland) (PATRIA-UNIDOS)]]
+|-
+| Alternate || ''Juan Gabriel Rojas Céspedes''
+|-
+| rowspan="2" | 4 || Member || Armandito Soliz Velásquez || rowspan="2" | [[Libre (Bolivia)|We are FREE (LIBRE)]]
+|-
+| Alternate || ''Blanca Yecenia Morón''
+|-
+| rowspan="2" | 5 || Member || Lilian Montaño Vivancos || rowspan="2" | [[Libre (Bolivia)|We are FREE (LIBRE)]]
+|-
+| Alternate || ''Nicolás Valverde García''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 71 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 3,863 || 3,366 || 2,767
+|| 2,793
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=2.8 |m5=4.1 |m10=4.7 |m15=3.6 |m20=3.6 |m25=4.3 |m30=4 |m35=4 |m40=3.1 |m45=3 |m50=3.3 |m55=3 |m60=2.4 |m65=1.8 |m70=1.5 |m75=1.2 |m80=0.8 |m85=0.5 |f0=3.5 |f5=3.6 |f10=4.5 |f15=3.1 |f20=3.5 |f25=3.7 |f30=3.5 |f35=3.3 |f40=2.8 |f45=3.1 |f50=2.4 |f55=2.8 |f60=2.5 |f65=1.9 |f70=1.3 |f75=1.3 |f80=0.9 |f85=0.8
+|mmax=5 |fmax=4.5
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Quechua || 58 || 2.1%
+|-
+| Campesino || 39 || 1.4%
+|-
+| Unspecified Indigenous || 33 || 1.2%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 2,485 || 89.0% || 2,188 || 79.1%
+|-
+| Quechua || 85 || 3.0% || 75 || 2.7%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Buena Vista
+* Candelaria
+* Chañara
+* Potrerillo
+* La Tranca
+* Moro Moro
+* Puerto Sahuintal
+* Alto Veladero
+* Añapanco
+* Ariruma
+* Juan Ramos
+* Lagunitas
+* Montekata
+* Pampa Negra
+* San Jose Barrial
+* Aguadilla
+* El Mojon
+* Las Pampas
+* Duraznillo
+* Abra del Astillero
+* La Senda
+* La Higuera
+* Torrecilla
+* Añapancu - el Tholar
+* El Palmar
+* Agua Amarilla
+* La Laja
+{{div col end}}
+
+{| class="wikitable"
+|+ Moro Moro Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Moro Moro''' || {{shade|color=red|62}}% || {{shade|color=red|43}}% || {{Decrease}} -19% || {{shade|color=blue|56}}% || {{shade|color=blue|10}}% || {{Decrease}} -46% || {{shade|color=green|74}}% || {{shade|color=green|31}}% || {{Decrease}} -43%
+|-
+| align=left | Santa Cruz || {{shade|color=red|35}}% || {{shade|color=red|21}}% || {{Decrease}} -15% || {{shade|color=blue|13}}% || {{shade|color=blue|4}}% || {{Decrease}} -9% || {{shade|color=green|70}}% || {{shade|color=green|41}}% || {{Decrease}} -29%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Moro Moro Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Moro Moro''' || {{shade|color=blue|12}}% || {{shade|color=blue|52}}% || {{Increase}} +40% || {{shade|color=green|0}}% || {{shade|color=green|85}}% || {{Increase}} +84% || {{shade|color=red|4}}% || {{shade|color=red|40}}% || {{Increase}} +36%
+|-
+| align=left | Santa Cruz || {{shade|color=blue|67}}% || {{shade|color=blue|79}}% || {{Increase}} +12% || {{shade|color=green|31}}% || {{shade|color=green|91}}% || {{Increase}} +61% || {{shade|color=red|18}}% || {{shade|color=red|33}}% || {{Increase}} +14%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|Moro Moro Municipality}}
+

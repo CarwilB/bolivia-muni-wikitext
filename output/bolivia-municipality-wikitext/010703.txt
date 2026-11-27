@@ -1,0 +1,161 @@
+'''Incahuasi Municipality''' is the third [[Municipalities of Bolivia|municipal section]] of the [[Nor Cinti Province]] in the [[Chuquisaca Department]] in [[Bolivia]]. Its municipal seat is Incahuasi.
+
+==Government==
+The Mayor of Incahuasi is Behimar Herrera Martínez, affiliated with Alianza Gente Nueva, who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 26 }}</ref>
+
+Incahuasi has a municipal council with seven seats, as do all municipalities with populations between 15,001 and 50,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Orlando Ortega Telera || rowspan="2" | Alianza Gente Nueva (AGN)
+|-
+| Alternate || ''Sonia Cruz Rodríguez''
+|-
+| rowspan="2" | 2 || Member || Valery Tejerina Rivera || rowspan="2" | Alianza Gente Nueva (AGN)
+|-
+| Alternate || ''Yamil Castro Rojas''
+|-
+| rowspan="2" | 3 || Member || Miriam Tapia Robles || rowspan="2" | Forever Chuquisaca (XS-CH)
+|-
+| Alternate || ''Efraín Tolaba Leytón''
+|-
+| rowspan="2" | 4 || Member || Porfidio Subia Romero || rowspan="2" | [[Third System Movement|Third System Movement (MTS)]]
+|-
+| Alternate || ''Elizabeth Lizbeth Martínez Padilla''
+|-
+| rowspan="2" | 5 || Member || Armando Flores Vallejos || rowspan="2" | Alianza Gente Nueva (AGN)
+|-
+| Alternate || ''Martha Vásquez Ortiz''
+|-
+| rowspan="2" | 6 || Member || Yamila Belén Camacho Moncada || rowspan="2" | Alianza Gente Nueva (AGN)
+|-
+| Alternate || ''Hernán Torres Ortega''
+|-
+| rowspan="2" | 7 || Member || TBD || rowspan="2" | Alianza Gente Nueva (AGN)
+|-
+| Alternate || ''TBD''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 26 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 10,709 || 13,056
+|| 16,484
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=4 |m5=4.2 |m10=5.3 |m15=4.5 |m20=4.5 |m25=4.5 |m30=3.8 |m35=3.6 |m40=3.6 |m45=3 |m50=2.5 |m55=2.2 |m60=1.9 |m65=1.4 |m70=1 |m75=0.8 |m80=0.4 |m85=0.3 |f0=4.3 |f5=4.4 |f10=5 |f15=4.3 |f20=4.8 |f25=3.8 |f30=3.4 |f35=3.2 |f40=2.9 |f45=2.8 |f50=2.2 |f55=2 |f60=1.6 |f65=1.2 |f70=1.1 |f75=0.6 |f80=0.4 |f85=0.5
+|mmax=5.5 |fmax=5
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Quechua || 7,945 || 48.2%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 13,437 || 81.5% || 9,218 || 70.6%
+|-
+| Quechua || 7,846 || 47.6% || 6,193 || 47.4%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* La Banda
+* Miraflores
+* Pueblo Alto
+* Santa Rosa
+* Incahuasi
+* Sultaca Baja
+* Jolencia
+* San Luis
+* Pueblo Bajo
+* Los Alamos
+* El Fuerte
+* Huajlaya
+* La Aguada
+* Lampazar
+* Quemado
+* San Andres
+* San Gregorio
+* San Marcelo
+* San Marcos
+* San Pedrito
+* Fructuoso
+* Lagunillas
+* San Benito
+* Tangoya
+* Chichapampa
+* Buena Vista
+* Cocha Loma
+* Agua y Cerca
+* Portillo
+* Pucara de Yatina
+* Quirusillas
+* Yatina
+* Buena Vista Centro
+* Chillajara
+* Chilca Cancha
+* Quewiñajara
+* El Verano
+* San Marcos
+{{div col end}}
+
+{| class="wikitable"
+|+ Incahuasi Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Incahuasi''' || {{shade|color=red|88}}% || {{shade|color=red|73}}% || {{Decrease}} -15% || {{shade|color=blue|63}}% || {{shade|color=blue|35}}% || {{Decrease}} -28% || {{shade|color=green|80}}% || {{shade|color=green|66}}% || {{Decrease}} -13%
+|-
+| align=left | Chuquisaca || {{shade|color=red|54}}% || {{shade|color=red|38}}% || {{Decrease}} -17% || {{shade|color=blue|41}}% || {{shade|color=blue|12}}% || {{Decrease}} -29% || {{shade|color=green|58}}% || {{shade|color=green|32}}% || {{Decrease}} -26%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Incahuasi Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Incahuasi''' || {{shade|color=blue|12}}% || {{shade|color=blue|34}}% || {{Increase}} +22% || {{shade|color=green|0}}% || {{shade|color=green|74}}% || {{Increase}} +73% || {{shade|color=red|4}}% || {{shade|color=red|18}}% || {{Increase}} +14%
+|-
+| align=left | Chuquisaca || {{shade|color=blue|39}}% || {{shade|color=blue|63}}% || {{Increase}} +24% || {{shade|color=green|16}}% || {{shade|color=green|89}}% || {{Increase}} +73% || {{shade|color=red|10}}% || {{shade|color=red|27}}% || {{Increase}} +17%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category| }}
+

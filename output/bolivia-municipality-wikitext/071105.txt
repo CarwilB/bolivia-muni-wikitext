@@ -1,0 +1,159 @@
+'''San Antonio de Lomerío Municipality''' is the fifth [[Municipalities of Bolivia|municipal section]] of the [[Ñuflo de Chaves Province]] in the [[Santa Cruz Department]] in [[Bolivia]]. Its municipal seat is San Ramón.
+
+==Government==
+The Mayor of San Antonio de Lomerío is Elvio Rodríguez Ramos, affiliated with All, who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 74 }}</ref>
+
+San Antonio de Lomerío has a municipal council with five seats, as do all municipalities with populations up to 15,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Lili Supayabe Chávez || rowspan="2" | [[Patria Alliance|Patria Alliance (Unity for the Homeland) (PATRIA-UNIDOS)]]
+|-
+| Alternate || ''TBD''
+|-
+| rowspan="2" | 2 || Member || Juan Castro Rodríguez || rowspan="2" | [[Patria Alliance|Patria Alliance (Unity for the Homeland) (PATRIA-UNIDOS)]]
+|-
+| Alternate || ''María Belen Parapaino Aguilar''
+|-
+| rowspan="2" | 3 || Member || Ángelica Posiva Pachuri || rowspan="2" | [[Patria Alliance|Patria Alliance (Unity for the Homeland) (PATRIA-UNIDOS)]]
+|-
+| Alternate || ''Julio Chuve Cesari''
+|-
+| rowspan="2" | 4 || Member || José Chuvez Parapaino || rowspan="2" | [[Patria Alliance|Patria Alliance (Unity for the Homeland) (PATRIA-UNIDOS)]]
+|-
+| Alternate || ''Isabel Chuviru Posiva''
+|-
+| rowspan="2" | 5 || Member || TBD || rowspan="2" | [[Patria Alliance|Patria Alliance (Unity for the Homeland) (PATRIA-UNIDOS)]]
+|-
+| Alternate || ''TBD''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 74 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 0 || 6,293 || 6,481
+|| 6,364
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=5.5 |m5=5.9 |m10=5.2 |m15=4.8 |m20=3.4 |m25=4 |m30=3.3 |m35=3.3 |m40=3.1 |m45=3.2 |m50=2.2 |m55=2 |m60=1.9 |m65=1.4 |m70=1 |m75=0.5 |m80=0.4 |m85=0.2 |f0=5.7 |f5=5.7 |f10=5.6 |f15=4.9 |f20=3.7 |f25=3.6 |f30=3.1 |f35=2.8 |f40=2.8 |f45=2.5 |f50=1.9 |f55=1.7 |f60=1.2 |f65=1.1 |f70=1 |f75=0.7 |f80=0.3 |f85=0.3
+|mmax=6 |fmax=6
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Chiquitano || 4,992 || 78.4%
+|-
+| Más de una descripción || 274 || 4.3%
+|-
+| Monkox || 232 || 3.6%
+|-
+| Indígena || 141 || 2.2%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 5,308 || 83.4% || 4,875 || 75.2%
+|-
+| Besiro || 2,550 || 40.1% || 2,193 || 33.8%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Bella Flor de Lomerio
+* El Cerrito de Lomerio
+* Coloradillo
+* El Puquio Cristo Rey
+* Fatima
+* Florida
+* Hacienda Versalles
+* Holanda de Lomerio
+* Monterito de Lomerio
+* Palmira de Lomerio
+* Potrerito de Lomerio
+* Salinas de Lomerio
+* San Andres de Lomerio
+* San Jose Obrero
+* San Pablo de Lomerio
+* San Simon
+* Santa Anita de Lomerio
+* Santo Rosario de Lomerio
+* Surusubi de Lomerio
+* Todos Santos
+* Totoca
+* San Antonio de Lomerio
+* Las Mangas de Lomerio
+* Cornocal de Lomerio
+* Estancia Curtiembre
+* La Asunta de Lomerio
+* Las Tranca de Lomerio
+* Puesto Nuevo de Lomerio
+* San Ignacio de Lomerio
+* San Lorenzo de Lomerio
+* Estancia la Mayola
+* Estancia Nuevo Horizonte
+* Estancia Santa Maria
+* La Union de Lomerio
+* Los Aceite de Lomerio
+* Los Ambaibos de Lomerio
+* Santa Teresita de Lomerio
+* Estancia los Tajibos
+{{div col end}}
+
+{| class="wikitable"
+|+ San Antonio de Lomerío Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''San Antonio de Lomerío''' || {{shade|color=red|83}}% || {{shade|color=red|50}}% || {{Decrease}} -32% || {{shade|color=blue|82}}% || {{shade|color=blue|5}}% || {{Decrease}} -76% || {{shade|color=green|40}}% || {{shade|color=green|6}}% || {{Decrease}} -33%
+|-
+| align=left | Santa Cruz || {{shade|color=red|35}}% || {{shade|color=red|21}}% || {{Decrease}} -15% || {{shade|color=blue|13}}% || {{shade|color=blue|4}}% || {{Decrease}} -9% || {{shade|color=green|70}}% || {{shade|color=green|41}}% || {{Decrease}} -29%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ San Antonio de Lomerío Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''San Antonio de Lomerío''' || {{shade|color=blue|10}}% || {{shade|color=blue|49}}% || {{Increase}} +39% || {{shade|color=green|2}}% || {{shade|color=green|79}}% || {{Increase}} +78% || {{shade|color=red|5}}% || {{shade|color=red|5}}% || {{Increase}} +0%
+|-
+| align=left | Santa Cruz || {{shade|color=blue|67}}% || {{shade|color=blue|79}}% || {{Increase}} +12% || {{shade|color=green|31}}% || {{shade|color=green|91}}% || {{Increase}} +61% || {{shade|color=red|18}}% || {{shade|color=red|33}}% || {{Increase}} +14%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|San Antonio de Lomerío Municipality}}
+

@@ -1,0 +1,136 @@
+'''Colcapirhua Municipality''' is the fifth [[Municipalities of Bolivia|municipal section]] of the [[Quillacollo Province]] in the [[Cochabamba Department]] in [[Bolivia]]. Its municipal seat is Colcapirhua.
+
+==Government==
+The Mayor of Colcapirhua is José Nelson Gallinate Torrico, affiliated with Unity, Democracy and Social Opportunity, who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 47 }}</ref>
+
+Colcapirhua has a municipal council with nine seats, as do all municipalities with populations between 50,001 and 75,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Roberto Rocha Flores || rowspan="2" | [[APB_Súmate|Autonomy for Bolivia – Join Up (APB-SÚMATE)]]
+|-
+| Alternate || ''María Elizabeth Crespo Rocha''
+|-
+| rowspan="2" | 2 || Member || Patricia Rodríguez Kahuana || rowspan="2" | [[APB_Súmate|Autonomy for Bolivia – Join Up (APB-SÚMATE)]]
+|-
+| Alternate || ''David Padilla Carmona''
+|-
+| rowspan="2" | 3 || Member || José Darlin Antezana Aquino || rowspan="2" | [[Libre (Bolivia)|We are FREE (LIBRE)]]
+|-
+| Alternate || ''Elena Sahara Zamora Estrada''
+|-
+| rowspan="2" | 4 || Member || Alizon Inga Miranda Terceros || rowspan="2" | [[Libre (Bolivia)|We are FREE (LIBRE)]]
+|-
+| Alternate || ''Franz Jaime Ulunque Lazarte''
+|-
+| rowspan="2" | 5 || Member || Óscar Carlos Leytón Arias || rowspan="2" | Unity, Democracy and Social Opportunity (UNIDOS)
+|-
+| Alternate || ''Paula Nataly Araníbar López''
+|-
+| rowspan="2" | 6 || Member || Elizabeth Hurtado Salazar || rowspan="2" | Unity, Democracy and Social Opportunity (UNIDOS)
+|-
+| Alternate || ''Álvaro Hernán Villarroel Huapalla''
+|-
+| rowspan="2" | 7 || Member || Luis Fernando Peña Jiménez || rowspan="2" | [[Revolutionary_Left_Front_(Bolivia)|Left Revolutionary Front (FRI)]]
+|-
+| Alternate || ''Nataly Jazmín Yapura Peña''
+|-
+| rowspan="2" | 8 || Member || Juan Carlos López Canedo || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Alejandra Roxana Zambrana Bustamante''
+|-
+| rowspan="2" | 9 || Member || Deysi Sánchez Hidalgo || rowspan="2" | [[Christian Democratic Party (Bolivia)|Christian Democratic Party (PDC)]]
+|-
+| Alternate || ''Guido Pinaya Méndez''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 47 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 22,219 || 41,980 || 51,990
+|| 66,505
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=3.3 |m5=4.5 |m10=4.7 |m15=4.6 |m20=4.4 |m25=4.2 |m30=4 |m35=3.6 |m40=3.5 |m45=2.7 |m50=2.1 |m55=1.8 |m60=1.7 |m65=1.3 |m70=0.9 |m75=0.6 |m80=0.4 |m85=0.3 |f0=3.1 |f5=4.3 |f10=4.4 |f15=4.3 |f20=4.6 |f25=4.5 |f30=4.3 |f35=4.1 |f40=3.7 |f45=3.1 |f50=2.5 |f55=2.1 |f60=2 |f65=1.5 |f70=1.1 |f75=0.8 |f80=0.5 |f85=0.4
+|mmax=5 |fmax=5
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Quechua || 11,185 || 16.8%
+|-
+| Aymara || 1,986 || 3.0%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 60,248 || 90.6% || 40,388 || 77.7%
+|-
+| Quechua || 17,386 || 26.1% || 18,142 || 34.9%
+|-
+| Aymara || 2,292 || 3.4% || 2,593 || 5.0%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Colcapirhua
+{{div col end}}
+
+{| class="wikitable"
+|+ Colcapirhua Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Colcapirhua''' || {{shade|color=red|17}}% || {{shade|color=red|7}}% || {{Decrease}} -10% || {{shade|color=blue|19}}% || {{shade|color=blue|16}}% || {{Decrease}} -3% || {{shade|color=green|81}}% || {{shade|color=green|18}}% || {{Decrease}} -63%
+|-
+| align=left | Cochabamba || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -16% || {{shade|color=blue|35}}% || {{shade|color=blue|23}}% || {{Decrease}} -12% || {{shade|color=green|51}}% || {{shade|color=green|38}}% || {{Decrease}} -14%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Colcapirhua Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Colcapirhua''' || {{shade|color=blue|86}}% || {{shade|color=blue|94}}% || {{Increase}} +8% || {{shade|color=green|40}}% || {{shade|color=green|97}}% || {{Increase}} +57% || {{shade|color=red|21}}% || {{shade|color=red|44}}% || {{Increase}} +24%
+|-
+| align=left | Cochabamba || {{shade|color=blue|57}}% || {{shade|color=blue|71}}% || {{Increase}} +14% || {{shade|color=green|26}}% || {{shade|color=green|92}}% || {{Increase}} +66% || {{shade|color=red|15}}% || {{shade|color=red|35}}% || {{Increase}} +19%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|Colcapirhua Municipality}}
+

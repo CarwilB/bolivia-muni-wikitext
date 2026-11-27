@@ -1,0 +1,193 @@
+'''Santiago de Andamarca Municipality''' is the first [[Municipalities of Bolivia|municipal section]] of the [[Sud Carangas Province]] in the [[Oruro Department]] in [[Bolivia]]. Its municipal seat is Santiago de Andamarca. Santiago de Andamarca Municipality is the larger and more populous of the two municipalities in [[Sud Carangas Province]].
+
+==Government==
+The Mayor of Santiago de Andamarca is Jhetter Nauro Choque Choque, affiliated with [[Third System Movement|Third System Movement]], who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 56 }}</ref>
+
+Santiago de Andamarca has a municipal council with five seats, as do all municipalities with populations up to 15,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Nayra Michelle Copacondo Ayma || rowspan="2" | [[Third System Movement|Third System Movement (MTS)]]
+|-
+| Alternate || ''Rojas Rufino Ticlla Coria''
+|-
+| rowspan="2" | 2 || Member || Cinda Filomena Choque Lucana || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Frelder Choque Calle''
+|-
+| rowspan="2" | 3 || Member || Ector Quispe Flores || rowspan="2" | Alianza Oruro Avanza (AORA)
+|-
+| Alternate || ''TBD''
+|-
+| rowspan="2" | 4 || Member || Santos Pérez Véliz || rowspan="2" | [[Third System Movement|Third System Movement (MTS)]]
+|-
+| Alternate || ''Nelida Analy Huayta Mamani''
+|-
+| rowspan="2" | 5 || Member || Jhoselin Ticlla Iñiguez || rowspan="2" | Jach'a-Jakisa-Sol-Fesorc
+|-
+| Alternate || ''Yuri Gustavo Bonifacio Vélez''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 56 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 3,005 || 4,588 || 5,216
+|| 6,311
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=2.9 |m5=4.1 |m10=4.5 |m15=3.3 |m20=3.7 |m25=3.9 |m30=3.7 |m35=3.3 |m40=3.2 |m45=3.1 |m50=3.1 |m55=2.8 |m60=2.9 |m65=2.2 |m70=2.3 |m75=1.4 |m80=0.9 |m85=0.6 |f0=2.8 |f5=4.1 |f10=3.8 |f15=3.3 |f20=3.5 |f25=3.5 |f30=2.9 |f35=2.9 |f40=2.8 |f45=2.8 |f50=2.7 |f55=2.9 |f60=2.8 |f65=2.7 |f70=1.5 |f75=1.2 |f80=1.1 |f85=0.8
+|mmax=4.5 |fmax=4.5
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Aymara || 4,761 || 75.4%
+|-
+| Quechua || 137 || 2.2%
+|-
+| Originario || 103 || 1.6%
+|-
+| Campesino || 98 || 1.6%
+|-
+| Unspecified Indigenous || 90 || 1.4%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 5,568 || 88.2% || 3,936 || 75.5%
+|-
+| Aymara || 4,050 || 64.2% || 3,539 || 67.8%
+|-
+| Quechua || 1,035 || 16.4% || 1,135 || 21.8%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Andamarca
+* Copacabana
+* Pocorcollo
+* Rosa Pata
+* Yuruna
+* Leque Pata
+* Cala Cala
+* Canalcollo
+* Bolivar
+* Orinoca
+* Chihuo
+* Calavillca
+* Ucumasi
+* Pocorcollo
+* Parantorre
+* Ancorcaya
+* Mara Mara
+* Tunavi
+* Misicuni
+* Taypihuano
+* Laguiloma
+* Tolaloma
+* Agua Cruz Ichucollo
+* Isallavi
+* Tarachullpa
+* Pacollo
+* Lloco
+* Pataquiri
+* Ventilla
+* Ichocollo
+* Bolivar
+* Churuni
+* Rosa Pata
+* Eduardo Avaroa
+* Chulluncayani
+* Yuruna
+* Cala Cala
+* Luramani
+* Huanupata
+* Jalsuri
+* Quisicollo
+* Huaricasa
+* Tica Ticani
+* Tomaquipa
+* Itapillani
+* Kisine
+* Labuyo
+* Bolivar
+* Irupata
+* Sipe Sipe
+* Jarenilla
+* Buena Vista
+* Chuchulaya
+* Moradilla
+* Atalampaya
+* Rio Grande
+* Sercarani
+* Cuizarpata
+* Mar Arenal
+* Cala Uta
+* Lamar Pata
+* Lokesa
+* Quequere
+* Huarikiri
+* Aleman
+* Papatalla
+* Qantupata
+* Totorani
+{{div col end}}
+
+{| class="wikitable"
+|+ Santiago de Andamarca Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Santiago de Andamarca''' || {{shade|color=red|88}}% || {{shade|color=red|70}}% || {{Decrease}} -18% || {{shade|color=blue|71}}% || {{shade|color=blue|34}}% || {{Decrease}} -37% || {{shade|color=green|93}}% || {{shade|color=green|74}}% || {{Decrease}} -19%
+|-
+| align=left | Oruro || {{shade|color=red|47}}% || {{shade|color=red|33}}% || {{Decrease}} -14% || {{shade|color=blue|29}}% || {{shade|color=blue|12}}% || {{Decrease}} -16% || {{shade|color=green|64}}% || {{shade|color=green|40}}% || {{Decrease}} -24%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Santiago de Andamarca Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Santiago de Andamarca''' || {{shade|color=blue|4}}% || {{shade|color=blue|23}}% || {{Increase}} +19% || {{shade|color=green|0}}% || {{shade|color=green|84}}% || {{Increase}} +84% || {{shade|color=red|1}}% || {{shade|color=red|19}}% || {{Increase}} +17%
+|-
+| align=left | Oruro || {{shade|color=blue|53}}% || {{shade|color=blue|68}}% || {{Increase}} +15% || {{shade|color=green|19}}% || {{shade|color=green|92}}% || {{Increase}} +73% || {{shade|color=red|11}}% || {{shade|color=red|32}}% || {{Increase}} +21%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|Santiago de Andamarca Municipality}}
+

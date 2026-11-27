@@ -1,0 +1,177 @@
+'''Caraparí Municipality''' is the second [[Municipalities of Bolivia|municipal section]] of the [[Gran Chaco Province]] in the [[Tarija Department]] in [[Bolivia]]. Its municipal seat is Caraparí.
+
+==Government==
+The Mayor of Caraparí is Mario Batallanos Morales, affiliated with First Tarija, who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 65 }}</ref>
+
+Caraparí has a municipal council with seven seats, as do all municipalities with populations between 15,001 and 50,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Gloria Solórzano Ortega || rowspan="2" | First Tarija
+|-
+| Alternate || ''José Antonio Oroza Reyes''
+|-
+| rowspan="2" | 2 || Member || César Alberto Quispe Rivera || rowspan="2" | First Tarija
+|-
+| Alternate || ''Yashiro Esmeralda Ayala Pérez''
+|-
+| rowspan="2" | 3 || Member || Paola Andrea Núñez Condori || rowspan="2" | Autonomist Movement of Work and Hope (MATE)
+|-
+| Alternate || ''Antonio Saldaña Pizarro''
+|-
+| rowspan="2" | 4 || Member || Gilberto Condori || rowspan="2" | Autonomist Movement of Work and Hope (MATE)
+|-
+| Alternate || ''Sofia Ángela Panique Tórrez''
+|-
+| rowspan="2" | 5 || Member || Marlene López Barriga || rowspan="2" | [[Christian Democratic Party (Bolivia)|Christian Democratic Party (PDC)]]
+|-
+| Alternate || ''Edwin Mendiola García''
+|-
+| rowspan="2" | 6 || Member || Maribel Herrera Fernández || rowspan="2" | [[Third System Movement|Third System Movement (MTS)]]
+|-
+| Alternate || ''Marino Osorio Gallardo''
+|-
+| rowspan="2" | 7 || Member || Richard Ariel Cruz Camacho || rowspan="2" | [[Patria Alliance|Patria Alliance (Unity for the Homeland)]]
+|-
+| Alternate || ''Martha Romina Añazgo Aban''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 65 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 7,816 || 9,035 || 15,366
+|| 15,559
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=4.1 |m5=5.5 |m10=5.5 |m15=4.1 |m20=3.3 |m25=4 |m30=4 |m35=4 |m40=3.5 |m45=3.2 |m50=2.4 |m55=2.3 |m60=2.1 |m65=1.4 |m70=1 |m75=0.6 |m80=0.4 |m85=0.4 |f0=3.7 |f5=5.4 |f10=5.1 |f15=3.9 |f20=3.4 |f25=4.2 |f30=4.1 |f35=3.5 |f40=3.3 |f45=2.4 |f50=2.1 |f55=1.7 |f60=1.6 |f65=1.2 |f70=0.8 |f75=0.5 |f80=0.5 |f85=0.6
+|mmax=5.5 |fmax=5.5
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Guaraní || 1,217 || 7.8%
+|-
+| Quechua || 735 || 4.7%
+|-
+| Campesino || 569 || 3.7%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 13,789 || 88.6% || 10,117 || 65.8%
+|-
+| Quechua || 972 || 6.2% || 1,060 || 6.9%
+|-
+| Guarani || 517 || 3.3% || 676 || 4.4%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Carapari
+* Aguayrendita
+* Barro Negro
+* Campo Largo
+* Chirimollar
+* Cortaderal
+* El Comun
+* Itaperenda
+* Layme
+* Loma Alta
+* Molino Viejo
+* San Alberto
+* Santa Rosa
+* Sausalito
+* San Martin
+* Buena Vista
+* San Antonio
+* Agua Blanca
+* Cañaveral
+* Itau
+* Iñiguazu
+* Las Sidras
+* Rio Negro
+* Salitral
+* Gutierrez
+* Cañitas
+* Yacunda
+* La Seca
+* Campo Largo Hito 22
+* San Nicolas
+* Berety Chaco
+* Canto del Agua
+* Fuerte Viejo
+* Lagunitas
+* Nazareno
+* Saladillo
+* San Antonio
+* Kapiguasuti
+* Cañada Ancha
+* Timboy
+* Isimiri
+* Acheral
+* Boyuy
+* Zapatera Norte
+* Zapatera Centro
+* Laguna del Diablo
+* Choere
+* Carahuatarenda
+{{div col end}}
+
+{| class="wikitable"
+|+ Caraparí Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Caraparí''' || {{shade|color=red|43}}% || {{shade|color=red|28}}% || {{Decrease}} -15% || {{shade|color=blue|67}}% || {{shade|color=blue|10}}% || {{Decrease}} -57% || {{shade|color=green|68}}% || {{shade|color=green|16}}% || {{Decrease}} -52%
+|-
+| align=left | Tarija || {{shade|color=red|35}}% || {{shade|color=red|21}}% || {{Decrease}} -13% || {{shade|color=blue|19}}% || {{shade|color=blue|8}}% || {{Decrease}} -12% || {{shade|color=green|45}}% || {{shade|color=green|23}}% || {{Decrease}} -22%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Caraparí Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Caraparí''' || {{shade|color=blue|19}}% || {{shade|color=blue|69}}% || {{Increase}} +50% || {{shade|color=green|2}}% || {{shade|color=green|90}}% || {{Increase}} +88% || {{shade|color=red|8}}% || {{shade|color=red|23}}% || {{Increase}} +15%
+|-
+| align=left | Tarija || {{shade|color=blue|61}}% || {{shade|color=blue|79}}% || {{Increase}} +17% || {{shade|color=green|24}}% || {{shade|color=green|92}}% || {{Increase}} +68% || {{shade|color=red|17}}% || {{shade|color=red|33}}% || {{Increase}} +16%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|Caraparí Municipality}}
+

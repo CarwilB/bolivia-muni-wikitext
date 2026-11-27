@@ -1,0 +1,174 @@
+'''Papel Pampa Municipality''' is the second [[Municipalities of Bolivia|municipal section]] of the [[Gualberto Villarroel Province]] in the [[La Paz Department]] in [[Bolivia]]. Its municipal seat is Papel Pampa.
+
+==Government==
+The Mayor of Papel Pampa is Luis Fundador Mamani Lucas, affiliated with [[es:Nueva Generación Patriótica|New Patriotic Generation]], who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 41 }}</ref>
+
+Papel Pampa has a municipal council with five seats, as do all municipalities with populations up to 15,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Maritza Rocha Lovera || rowspan="2" | [[es:Nueva Generación Patriótica|New Patriotic Generation (NGP)]]
+|-
+| Alternate || ''Emilio Huanca Ticona''
+|-
+| rowspan="2" | 2 || Member || Lorenza Hilda Flores Cabezas || rowspan="2" | [[es:Nueva Generación Patriótica|New Patriotic Generation (NGP)]]
+|-
+| Alternate || ''TBD''
+|-
+| rowspan="2" | 3 || Member || Faviola Cristina Tupa Mamani || rowspan="2" | Innovación Humana (IH)
+|-
+| Alternate || ''Luis Miguel Mamani Luna''
+|-
+| rowspan="2" | 4 || Member || Beatriz Ross Mery Calle Soliz || rowspan="2" | Movimiento VIDA
+|-
+| Alternate || ''Edgar Blanco Fernández''
+|-
+| rowspan="2" | 5 || Member || Martha Cabezas Herrera || rowspan="2" | Movimiento VIDA
+|-
+| Alternate || ''Alfredo Huiza Herrera''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 41 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 5,039 || 6,053 || 7,003
+|| 6,649
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=3 |m5=4.1 |m10=4.4 |m15=3 |m20=3.8 |m25=3.9 |m30=3.4 |m35=3.9 |m40=3.7 |m45=3.1 |m50=3.4 |m55=2.6 |m60=3 |m65=2.7 |m70=2.6 |m75=1.7 |m80=0.8 |m85=0.5 |f0=2.9 |f5=3.7 |f10=3.9 |f15=3.7 |f20=3.4 |f25=3.1 |f30=2.8 |f35=2.7 |f40=2.6 |f45=2.5 |f50=2.9 |f55=2.9 |f60=2.4 |f65=2.3 |f70=1.6 |f75=1.4 |f80=0.9 |f85=0.9
+|mmax=4.5 |fmax=4
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Aymara || 5,039 || 75.8%
+|-
+| Campesino || 315 || 4.7%
+|-
+| Originario || 92 || 1.4%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 5,732 || 86.2% || 5,392 || 77.0%
+|-
+| Aymara || 5,118 || 77.0% || 5,233 || 74.7%
+|-
+| Quechua || 209 || 3.1% || 251 || 3.6%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Cosiraya
+* Tholapata
+* Villa Palca
+* Papel Pampa
+* Cayllasirca
+* Huancuri
+* Karuamaya
+* Loma Blanca
+* Jokho Calle
+* Uma Palca
+* Circa Cruzani
+* Cruzani Alta
+* Concepcion Pucarani
+* Llojlla Chico
+* Llojlla Grande
+* Mariscal Andres de Santa Cruz
+* Yampara Chico
+* Yampara Grande
+* Mollebamba
+* Anathola
+* Huarachi
+* Alianza
+* Bolivar
+* Janko Huicho
+* Laruta
+* Unopata
+* Union Tholar
+* Laruta Circa Grande
+* San Jose Alto
+* San Jose Centro
+* Santa Ana
+* Centro Unopata
+* Choque Huito
+* Cañaviri Alto
+* San Felipe de Challa
+* Cayllachura
+* Rivera Baja San Miguel
+* Alto Rivera Circuyo Toloma
+* Centro Rivera
+* Rivera Alta
+* Tituza
+* Colqueamaya Alta
+* Colqueamaya Baja
+* Janko Phity
+* Santa Ana Alta
+* Santa Ana Baja
+* Copacabana Campo Verde
+* Villa Concepcion
+* Villa Dolores Agustin
+* Cristo Asuncion San Felipe
+* Union Escalona
+* Virgen de Copacabana
+* Pacollo
+{{div col end}}
+
+{| class="wikitable"
+|+ Papel Pampa Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Papel Pampa''' || {{shade|color=red|94}}% || {{shade|color=red|75}}% || {{Decrease}} -19% || {{shade|color=blue|62}}% || {{shade|color=blue|25}}% || {{Decrease}} -37% || {{shade|color=green|48}}% || {{shade|color=green|38}}% || {{Decrease}} -10%
+|-
+| align=left | La Paz || {{shade|color=red|46}}% || {{shade|color=red|32}}% || {{Decrease}} -15% || {{shade|color=blue|24}}% || {{shade|color=blue|10}}% || {{Decrease}} -14% || {{shade|color=green|48}}% || {{shade|color=green|27}}% || {{Decrease}} -22%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Papel Pampa Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Papel Pampa''' || {{shade|color=blue|2}}% || {{shade|color=blue|37}}% || {{Increase}} +35% || {{shade|color=green|1}}% || {{shade|color=green|85}}% || {{Increase}} +84% || {{shade|color=red|5}}% || {{shade|color=red|20}}% || {{Increase}} +16%
+|-
+| align=left | La Paz || {{shade|color=blue|54}}% || {{shade|color=blue|72}}% || {{Increase}} +18% || {{shade|color=green|22}}% || {{shade|color=green|91}}% || {{Increase}} +69% || {{shade|color=red|10}}% || {{shade|color=red|29}}% || {{Increase}} +19%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|Papel Pampa Municipality}}
+

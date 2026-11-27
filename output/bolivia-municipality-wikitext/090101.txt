@@ -1,0 +1,160 @@
+'''Cobija Municipality''' is the first [[Municipalities of Bolivia|municipal section]] of the [[Nicolás Suárez Province]] in the [[Pando Department]] in [[Bolivia]]. Its municipal seat is Cobija. It is the most populous municipality in [[Pando Department]].<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download| date = 2025}}</ref>
+
+==Government==
+The Mayor of Cobija is Diego Armando Suárez Viana, affiliated with Libre Pando, who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 81 }}</ref>
+
+Cobija has a municipal council with eleven seats, as do all department capitals.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Paula Paxi Suxo || rowspan="2" | Libre Pando (LIBRE-PANDO)
+|-
+| Alternate || ''Elio Deivy López Suárez''
+|-
+| rowspan="2" | 2 || Member || Víctor Salim Vargas Kerdy || rowspan="2" | Autonomist Democratic Movement (MDA)
+|-
+| Alternate || ''Elva Mildre Sivila Sivila''
+|-
+| rowspan="2" | 3 || Member || Herbert Salvatierra Becerra || rowspan="2" | Libre Pando (LIBRE-PANDO)
+|-
+| Alternate || ''Leimy Sarita Condori Vidaurre''
+|-
+| rowspan="2" | 4 || Member || Yerko Ojopi Sosa || rowspan="2" | [[APB_Súmate|Autonomy for Bolivia – Join Up (APB-SÚMATE)]]
+|-
+| Alternate || ''María Angélica Roca Callaú''
+|-
+| rowspan="2" | 5 || Member || Alison Judith Ramallo Montes || rowspan="2" | Autonomist Democratic Movement (MDA)
+|-
+| Alternate || ''Hugo Simón Flores Bustillos''
+|-
+| rowspan="2" | 6 || Member || Sandra Inés Menacho Soria || rowspan="2" | Libre Pando (LIBRE-PANDO)
+|-
+| Alternate || ''Carlos David Esquivel Coímbra''
+|-
+| rowspan="2" | 7 || Member || Yasser Pessoa Azad || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Jhoys Lainy Martínez Oliveira''
+|-
+| rowspan="2" | 8 || Member || Hower Ricardo Luna Semo || rowspan="2" | Autonomist Democratic Movement (MDA)
+|-
+| Alternate || ''María Laura Durán Saravia''
+|-
+| rowspan="2" | 9 || Member || Hernán Marcelo Álvarez Carcamo || rowspan="2" | Libre Pando (LIBRE-PANDO)
+|-
+| Alternate || ''Erika Daviana Moura Coca''
+|-
+| rowspan="2" | 10 || Member || Norbertha Mamani Callisaya || rowspan="2" | [[APB_Súmate|Autonomy for Bolivia – Join Up (APB-SÚMATE)]]
+|-
+| Alternate || ''Warner Bráñez Baquero''
+|-
+| rowspan="2" | 11 || Member || Nataly Kimberling Choclo Menacho || rowspan="2" | Libre Pando (LIBRE-PANDO)
+|-
+| Alternate || ''Guillermo Pozo Aguilar''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 81 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 11,375 || 22,324 || 46,267
+|| 55,114
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=3.7 |m5=5.4 |m10=5.7 |m15=5.8 |m20=5.2 |m25=4.4 |m30=4 |m35=4 |m40=3.4 |m45=2.7 |m50=2.2 |m55=1.4 |m60=1.2 |m65=0.8 |m70=0.6 |m75=0.4 |m80=0.2 |m85=0.1 |f0=3.6 |f5=5.1 |f10=5.5 |f15=4.7 |f20=5.1 |f25=4.6 |f30=4.3 |f35=3.9 |f40=3.4 |f45=2.4 |f50=1.8 |f55=1.4 |f60=1.1 |f65=0.8 |f70=0.5 |f75=0.3 |f80=0.2 |f85=0.1
+|mmax=6 |fmax=5.5
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Aymara || 3,681 || 6.7%
+|-
+| Quechua || 1,213 || 2.2%
+|-
+| Campesino || 617 || 1.1%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 48,929 || 88.8% || 32,106 || 69.4%
+|-
+| Aymara || 3,112 || 5.6% || 3,775 || 8.2%
+|-
+| Quechua || 1,728 || 3.1% || 2,139 || 4.6%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Cobija
+* Avaroa
+* Nueva Esperanza
+* Villa Fatima
+* Alto Bahia
+* Nuevo Triunfo
+* Mejillones
+* Villa Busch
+* Villa Rosario
+* 17 de Mayo
+* Sujal
+* Ponton
+* Marapani
+* Belmonte
+* Nueva Santa Cruz
+{{div col end}}
+
+{| class="wikitable"
+|+ Cobija Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Cobija''' || {{shade|color=red|31}}% || {{shade|color=red|14}}% || {{Decrease}} -16% || {{shade|color=blue|24}}% || {{shade|color=blue|20}}% || {{Decrease}} -4% || {{shade|color=green|91}}% || {{shade|color=green|57}}% || {{Decrease}} -34%
+|-
+| align=left | Pando || {{shade|color=red|59}}% || {{shade|color=red|41}}% || {{Decrease}} -18% || {{shade|color=blue|58}}% || {{shade|color=blue|38}}% || {{Decrease}} -20% || {{shade|color=green|65}}% || {{shade|color=green|38}}% || {{Decrease}} -26%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Cobija Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Cobija''' || {{shade|color=blue|71}}% || {{shade|color=blue|75}}% || {{Increase}} +3% || {{shade|color=green|27}}% || {{shade|color=green|94}}% || {{Increase}} +67% || {{shade|color=red|14}}% || {{shade|color=red|19}}% || {{Increase}} +4%
+|-
+| align=left | Pando || {{shade|color=blue|39}}% || {{shade|color=blue|57}}% || {{Increase}} +18% || {{shade|color=green|13}}% || {{shade|color=green|87}}% || {{Increase}} +74% || {{shade|color=red|9}}% || {{shade|color=red|14}}% || {{Increase}} +5%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|Cobija Municipality}}
+

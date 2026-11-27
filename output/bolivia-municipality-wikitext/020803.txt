@@ -1,0 +1,143 @@
+'''Tiahuanaco Municipality''' is the third [[Municipalities of Bolivia|municipal section]] of the [[Ingavi Province]] in the [[La Paz Department]] in [[Bolivia]]. Its municipal seat is Tiahuanacu.
+
+==Government==
+The Mayor of Tiahuanaco is Felipe Chura Limachi, affiliated with [[APB_Súmate|Autonomy for Bolivia – Join Up]], who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 34 }}</ref>
+
+Tiahuanaco has a municipal council with five seats, as do all municipalities with populations up to 15,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Vidal Mamani Quispe || rowspan="2" | Patriotic Social Alliance (ASP)
+|-
+| Alternate || ''Eva Quispe Quispe''
+|-
+| rowspan="2" | 2 || Member || Valerio Quispe Ramírez || rowspan="2" | [[Christian Democratic Party (Bolivia)|Christian Democratic Party (PDC)]]
+|-
+| Alternate || ''Ruth Aduviri Mamani''
+|-
+| rowspan="2" | 3 || Member || Valerio José Patti Quispe || rowspan="2" | Union for Change (UPC)
+|-
+| Alternate || ''Verónica Teresa Choque Chambilla''
+|-
+| rowspan="2" | 4 || Member || Daria Mamani Uruchi || rowspan="2" | [[APB_Súmate|Autonomy for Bolivia – Join Up (APB-SÚMATE)]]
+|-
+| Alternate || ''Richard Patti Chura''
+|-
+| rowspan="2" | 5 || Member || Miguel Ángel Callisaya Mamani || rowspan="2" | Innovación Humana (IH)
+|-
+| Alternate || ''Aditha Mamani Chipana''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 34 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 9,477 || 11,309 || 12,189
+|| 13,648
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=3.4 |m5=4.9 |m10=4.9 |m15=3.4 |m20=3.8 |m25=3.4 |m30=3 |m35=2.6 |m40=2.5 |m45=2.6 |m50=2.4 |m55=2.3 |m60=2.3 |m65=2.2 |m70=1.8 |m75=1.2 |m80=0.6 |m85=0.5 |f0=3.6 |f5=4.5 |f10=4.6 |f15=3.9 |f20=3.9 |f25=4 |f30=3.1 |f35=2.9 |f40=3.3 |f45=2.9 |f50=2.8 |f55=2.9 |f60=2.7 |f65=2.4 |f70=1.7 |f75=1.4 |f80=0.9 |f85=0.7
+|mmax=5 |fmax=5
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Aymara || 10,912 || 80.0%
+|-
+| Campesino || 444 || 3.3%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 11,151 || 81.7% || 9,289 || 76.2%
+|-
+| Aymara || 10,238 || 75.0% || 9,732 || 79.8%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Achaca
+* Caluyo
+* Causaya
+* Chambi Chico
+* Corpa
+* Guaraya
+* Kasa Achuta
+* Pircuta
+* Yanamani
+* Tiawanacu
+* Wancollo
+* Achuta Grande
+* Pillapi
+* Chusicani
+* Huaycuyo
+* Huacullani
+* Capiri
+* Huaycuyo
+* Huari Chico
+* Queruni
+* Chambi Grande
+* Humamarca
+* Rosa Pata
+* Suriri
+* Yanarico
+* Pillapi San Agustin
+{{div col end}}
+
+{| class="wikitable"
+|+ Tiahuanaco Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Tiahuanaco''' || {{shade|color=red|82}}% || {{shade|color=red|58}}% || {{Decrease}} -24% || {{shade|color=blue|67}}% || {{shade|color=blue|24}}% || {{Decrease}} -43% || {{shade|color=green|62}}% || {{shade|color=green|44}}% || {{Decrease}} -18%
+|-
+| align=left | La Paz || {{shade|color=red|46}}% || {{shade|color=red|32}}% || {{Decrease}} -15% || {{shade|color=blue|24}}% || {{shade|color=blue|10}}% || {{Decrease}} -14% || {{shade|color=green|48}}% || {{shade|color=green|27}}% || {{Decrease}} -22%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Tiahuanaco Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Tiahuanaco''' || {{shade|color=blue|12}}% || {{shade|color=blue|47}}% || {{Increase}} +35% || {{shade|color=green|1}}% || {{shade|color=green|83}}% || {{Increase}} +82% || {{shade|color=red|1}}% || {{shade|color=red|20}}% || {{Increase}} +19%
+|-
+| align=left | La Paz || {{shade|color=blue|54}}% || {{shade|color=blue|72}}% || {{Increase}} +18% || {{shade|color=green|22}}% || {{shade|color=green|91}}% || {{Increase}} +69% || {{shade|color=red|10}}% || {{shade|color=red|29}}% || {{Increase}} +19%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|Tiahuanacu Municipality}}
+

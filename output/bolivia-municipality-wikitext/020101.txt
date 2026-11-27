@@ -1,0 +1,210 @@
+'''La Paz Municipality''' is the first [[Municipalities of Bolivia|municipal section]] of the [[Murillo Province]] in the [[La Paz Department]] in [[Bolivia]]. Its municipal seat is Nuestra Señora de la Paz. It is the second most populous municipality in [[La Paz Department]].<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download| date = 2025}}</ref>
+
+==Government==
+The Mayor of La Paz is César Luis Dockweiler Suárez, affiliated with Innovación Humana, who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 28 }}</ref>
+
+La Paz has a municipal council with eleven seats, as do all department capitals and municipalities with populations over 75,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Ximena Carola Antezana Pantoja || rowspan="2" | Patriotic Social Alliance (ASP)
+|-
+| Alternate || ''Ramiro Mijail Lizondo Mejia''
+|-
+| rowspan="2" | 2 || Member || Casimira Alejandra Lema Molina || rowspan="2" | We Will Win (VENCEREMOS)
+|-
+| Alternate || ''Freddy Alejandro Segovia Landaeta''
+|-
+| rowspan="2" | 3 || Member || Waldy Eduarda Caballero Apahaza || rowspan="2" | Together to the Call of the People (JALLALLA LP)
+|-
+| Alternate || ''Javier Marcelino Guerra Hernani''
+|-
+| rowspan="2" | 4 || Member || Adriana Ligia Murillo De La Barra || rowspan="2" | [[APB_Súmate|Autonomy for Bolivia – Join Up (APB-SÚMATE)]]
+|-
+| Alternate || ''Edgar Miguel Vélez García''
+|-
+| rowspan="2" | 5 || Member || Fernando Ruiz Saldias Pericón || rowspan="2" | Sum up for the Common Good (SPBC)
+|-
+| Alternate || ''Edmy Jannett Borja Canedo''
+|-
+| rowspan="2" | 6 || Member || Miryam Virginia Aguilar Rodríguez || rowspan="2" | Innovación Humana (IH)
+|-
+| Alternate || ''Jaime Rufino Tiñini Callisaya''
+|-
+| rowspan="2" | 7 || Member || Mario Virgilio Apaza Ávalos || rowspan="2" | We are Peace (ASLP)
+|-
+| Alternate || ''Ingrid Neyla Tórrez Camacho''
+|-
+| rowspan="2" | 8 || Member || Fabian Ii Yaksic Feraudy || rowspan="2" | We Will Win (VENCEREMOS)
+|-
+| Alternate || ''Youstine Zuleica Orihuela Gómez''
+|-
+| rowspan="2" | 9 || Member || Juan Carlos Machicao Castillo || rowspan="2" | Innovación Humana (IH)
+|-
+| Alternate || ''Valeria Villalba Pacheco''
+|-
+| rowspan="2" | 10 || Member || Alejandra Mabel Delgado Cameo || rowspan="2" | We are Peace (ASLP)
+|-
+| Alternate || ''Claudio Fernando Avendaño Tancara''
+|-
+| rowspan="2" | 11 || Member || Ángela Victoria Calabi Nowotny || rowspan="2" | Innovación Humana (IH)
+|-
+| Alternate || ''Luis Reynaldo Vargas Mendoza''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 28 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 715,900 || 793,293 || 766,468
+|| 757,431
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=2.5 |m5=3.6 |m10=3.9 |m15=4.1 |m20=4.4 |m25=4.3 |m30=4.2 |m35=3.7 |m40=3.7 |m45=3.1 |m50=2.7 |m55=2.1 |m60=1.9 |m65=1.5 |m70=1.2 |m75=0.8 |m80=0.5 |m85=0.4 |f0=2.4 |f5=3.5 |f10=3.8 |f15=3.9 |f20=4.2 |f25=4.3 |f30=4.2 |f35=4.1 |f40=4 |f45=3.4 |f50=3 |f55=2.5 |f60=2.4 |f65=1.9 |f70=1.5 |f75=1.1 |f80=0.7 |f85=0.6
+|mmax=4.5 |fmax=4.5
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Aymara || 141,157 || 18.6%
+|-
+| Quechua || 14,763 || 1.9%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 702,098 || 92.7% || 588,148 || 76.7%
+|-
+| Aymara || 122,350 || 16.2% || 164,153 || 21.4%
+|-
+| Quechua || 23,562 || 3.1% || 39,040 || 5.1%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* La Paz
+* Alto Achachicala
+* Hampaturi
+* Uma Palca
+* Pongo
+* Pantini
+* Achachicala Centro
+* Carpani
+* Choquechihuani
+* Lorocota
+* Quiñuma
+* Achachicala
+* Originaria Chacaltaya
+* Palcoma
+* Jacha Kora
+* Sunturuta
+* Hampaturi Chico
+* Apaña
+* Cahua Grande
+* Cansique
+* Chiviraque
+* Coscapa
+* Harca
+* Huayllipaya
+* Jacha Loma
+* Llaullini
+* Zongo
+* Isicani
+* Choro Tiquimani
+* Chucura Bajo
+* Coscapa Bajo
+* Primera Esperanza
+* Villa Esperanza
+* Cobija
+* Huaji
+* Monte Verde
+* Zongo Tropico
+* Cahua Chico
+* Botijlaca
+* Cambaya
+* Cañaviri
+* Chirimoyani
+* Cuticucho
+* Quimsa Mojenitani
+* Santa Rosa
+* 2 de Agosto
+* Huari Cunca
+* Chuquini
+* Cielo Jahuira
+* Monte Olivo
+* Tambo Pata
+* Esmeralda
+* Islani Bajo
+* Llusijachi
+* Segunda Esperanza
+* Ingavi
+* Apana
+* Chucura Alto
+* Illampu
+* San Jorge Segundo
+* Urujara
+* Chururaqui
+* Nueva Esperanza
+* Huayrapta
+* Susupi
+* Wilacota
+* Tirma
+{{div col end}}
+
+{| class="wikitable"
+|+ La Paz Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''La Paz''' || {{shade|color=red|14}}% || {{shade|color=red|7}}% || {{Decrease}} -7% || {{shade|color=blue|8}}% || {{shade|color=blue|3}}% || {{Decrease}} -6% || {{shade|color=green|21}}% || {{shade|color=green|5}}% || {{Decrease}} -16%
+|-
+| align=left | La Paz Department || {{shade|color=red|46}}% || {{shade|color=red|32}}% || {{Decrease}} -15% || {{shade|color=blue|24}}% || {{shade|color=blue|10}}% || {{Decrease}} -14% || {{shade|color=green|48}}% || {{shade|color=green|27}}% || {{Decrease}} -22%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ La Paz Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''La Paz''' || {{shade|color=blue|88}}% || {{shade|color=blue|95}}% || {{Increase}} +7% || {{shade|color=green|51}}% || {{shade|color=green|98}}% || {{Increase}} +47% || {{shade|color=red|19}}% || {{shade|color=red|35}}% || {{Increase}} +16%
+|-
+| align=left | La Paz Department || {{shade|color=blue|54}}% || {{shade|color=blue|72}}% || {{Increase}} +18% || {{shade|color=green|22}}% || {{shade|color=green|91}}% || {{Increase}} +69% || {{shade|color=red|10}}% || {{shade|color=red|29}}% || {{Increase}} +19%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|La Paz Municipality, Bolivia}}
+

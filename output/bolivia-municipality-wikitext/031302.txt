@@ -1,0 +1,149 @@
+'''Vila Vila Municipality''' is the second [[Municipalities of Bolivia|municipal section]] of the [[Mizque Province]] in the [[Cochabamba Department]] in [[Bolivia]]. Its municipal seat is Vila Vila.
+
+==Government==
+The Mayor of Vila Vila is Jorge Maldonado Pozo, affiliated with Soluciones con Todos, who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 49 }}</ref>
+
+Vila Vila has a municipal council with five seats, as do all municipalities with populations up to 15,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Vilma Guzmán Rodríguez || rowspan="2" | Soluciones con Todos
+|-
+| Alternate || ''Wilfredo Pardo Soria''
+|-
+| rowspan="2" | 2 || Member || Johnny Quillca Crespo || rowspan="2" | Soluciones con Todos
+|-
+| Alternate || ''Pilar López García''
+|-
+| rowspan="2" | 3 || Member || Julia Veisaga Balderrama || rowspan="2" | Soluciones con Todos
+|-
+| Alternate || ''Filiberto Fernández Rodríguez''
+|-
+| rowspan="2" | 4 || Member || Lidia Claros Ferrel || rowspan="2" | [[es:Nueva Generación Patriótica|New Patriotic Generation (NGP)]]
+|-
+| Alternate || ''Bernardo Balderrama Orosco''
+|-
+| rowspan="2" | 5 || Member || Remberto Rejas López || rowspan="2" | [[es:Nueva Generación Patriótica|New Patriotic Generation (NGP)]]
+|-
+| Alternate || ''Rosalía Pardo López''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 49 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 4,170 || 4,591 || 5,459
+|| 5,244
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=7.1 |m5=5 |m10=5.9 |m15=4.9 |m20=4.7 |m25=3.5 |m30=3 |m35=2.6 |m40=2.4 |m45=2.2 |m50=2 |m55=1.9 |m60=1.6 |m65=1.1 |m70=1.2 |m75=0.6 |m80=0.4 |m85=0.3 |f0=6.6 |f5=6.3 |f10=5.4 |f15=4.6 |f20=4.2 |f25=3.3 |f30=2.4 |f35=2.2 |f40=2.5 |f45=1.8 |f50=1.9 |f55=1.8 |f60=1.9 |f65=1.6 |f70=1.1 |f75=0.8 |f80=0.5 |f85=0.5
+|mmax=7.5 |fmax=7
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Quechua || 3,756 || 71.6%
+|-
+| Campesino || 103 || 2.0%
+|-
+| Unspecified Indigenous || 101 || 1.9%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Quechua || 4,042 || 77.1% || 4,185 || 76.7%
+|-
+| Spanish || 2,851 || 54.4% || 2,071 || 37.9%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Caroma
+* Chillijchi
+* Mojon
+* Pilpina
+* Pucarani
+* Vila Vila
+* Kaspi Corral
+* San Nicolas
+* Sivingani Sur
+* Sotace
+* Zapallar
+* Centro Arrumani
+* Aguada B
+* Jarka Kasa
+* Mulo Cuchu
+* Pocotaica
+* Aguada Alta
+* Contreras
+* Cuevas Pampa
+* Kollco Mayo
+* Machajmarca
+* Sivingani Alto
+* Tako Kassa
+* Yuraq Kasa
+* Sivingani
+* Calachaca
+* Sub Vila Vila
+* Qhochini
+* Kuchu Arrumani
+* Siquimira
+{{div col end}}
+
+{| class="wikitable"
+|+ Vila Vila Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Vila Vila''' || {{shade|color=red|92}}% || {{shade|color=red|83}}% || {{Decrease}} -9% || {{shade|color=blue|53}}% || {{shade|color=blue|42}}% || {{Decrease}} -11% || {{shade|color=green|97}}% || {{shade|color=green|74}}% || {{Decrease}} -23%
+|-
+| align=left | Cochabamba || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -16% || {{shade|color=blue|35}}% || {{shade|color=blue|23}}% || {{Decrease}} -12% || {{shade|color=green|51}}% || {{shade|color=green|38}}% || {{Decrease}} -14%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Vila Vila Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Vila Vila''' || {{shade|color=blue|1}}% || {{shade|color=blue|15}}% || {{Increase}} +14% || {{shade|color=green|0}}% || {{shade|color=green|73}}% || {{Increase}} +72% || {{shade|color=red|1}}% || {{shade|color=red|6}}% || {{Increase}} +5%
+|-
+| align=left | Cochabamba || {{shade|color=blue|57}}% || {{shade|color=blue|71}}% || {{Increase}} +14% || {{shade|color=green|26}}% || {{shade|color=green|92}}% || {{Increase}} +66% || {{shade|color=red|15}}% || {{shade|color=red|35}}% || {{Increase}} +19%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|Vila Vila Municipality}}
+

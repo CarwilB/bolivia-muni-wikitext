@@ -1,0 +1,313 @@
+'''San Julián Municipality''' is the fourth [[Municipalities of Bolivia|municipal section]] of the [[Ñuflo de Chaves Province]] in the [[Santa Cruz Department]] in [[Bolivia]]. Its municipal seat is San Antonio de Lomerio. It is the most populous municipality in [[Ñuflo de Chaves Province]].<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download| date = 2025}}</ref>
+
+==Government==
+The Mayor of San Julián is Carlos Vaca García, affiliated with Strength and Hope, who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 74 }}</ref>
+
+San Julián has a municipal council with seven seats, as do all municipalities with populations between 15,001 and 50,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref> One of those seats is an Indigenous seat assigned by the Guaraní according to its own norms and procedures.
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Daniel Sánchez Ortiz || rowspan="2" | Strength and Hope (FE)
+|-
+| Alternate || ''Silvia Saldaña Mur''
+|-
+| rowspan="2" | 2 || Member || Silvia Pérez Maidana || rowspan="2" | All (TODOS)
+|-
+| Alternate || ''Jorge Alberto Quiróz López''
+|-
+| rowspan="2" | 3 || Member || Rosmeri Espínoza Iriarte || rowspan="2" | Strength and Hope (FE)
+|-
+| Alternate || ''Javier Ayarachi Vargas''
+|-
+| rowspan="2" | 4 || Member || Flavio García Corso || rowspan="2" | All (TODOS)
+|-
+| Alternate || ''Erika Quedy Villca Cruz''
+|-
+| rowspan="2" | 5 || Member || Bernardo Arandia Flores || rowspan="2" | Strength and Hope (FE)
+|-
+| Alternate || ''Olga Ríos Alvarado''
+|-
+| rowspan="2" | 6 || Member || Eusebia Uribe Contreras || rowspan="2" | All (TODOS)
+|-
+| Alternate || ''Marcelino Villca Escobar''
+|-
+| rowspan="2" | 7 || Member || Abraham Braulio Cruz || rowspan="2" | Guaraní
+|-
+| Alternate || ''Elizabeth Carpio Espindola''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 74 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 0 || 38,027 || 47,416
+|| 44,909
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=4.7 |m5=5.8 |m10=5.9 |m15=4.7 |m20=4.5 |m25=4.3 |m30=3.8 |m35=3.4 |m40=3 |m45=2.5 |m50=1.9 |m55=1.7 |m60=1.6 |m65=1.4 |m70=0.8 |m75=0.5 |m80=0.2 |m85=0.2 |f0=4.4 |f5=5.4 |f10=6 |f15=4.9 |f20=4.8 |f25=4.7 |f30=3.9 |f35=3.2 |f40=2.7 |f45=2.2 |f50=1.7 |f55=1.4 |f60=1.3 |f65=1 |f70=0.6 |f75=0.4 |f80=0.2 |f85=0.2
+|mmax=6 |fmax=6
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Quechua || 10,462 || 23.3%
+|-
+| Campesino || 2,467 || 5.5%
+|-
+| Guaraní || 1,095 || 2.4%
+|-
+| Chiquitano || 717 || 1.6%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 38,199 || 85.1% || 32,301 || 68.1%
+|-
+| Quechua || 11,822 || 26.3% || 13,645 || 28.8%
+|-
+| Guarani || 803 || 1.8% || 603 || 1.3%
+|-
+| Aymara || 570 || 1.3% || 747 || 1.6%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* 15 de Junio - el Porvenir
+* Bartolina Sisa
+* Nucleo 25 B Villa Resistencia
+* San Vicente
+* Nucleo 26 Villa Cotoca
+* Menonita las Palmas
+* Villa Esperanza
+* Nucleo B9 Villa Nueva
+* Yanaigua
+* Los Nades Nucleo 22
+* Villa Soledad
+* Miraflores
+* Curichi
+* Los Andes
+* Limoncito 2b
+* Alianza del Sur Nucleo 28a
+* Illimani Nucleo 29
+* Libertad
+* Los Laureles
+* El Limonal Nucleo 32
+* Nucleo 15 Villa Pampa
+* Nucleo 30 Sagrado Corazon
+* Ponderosa
+* Santa Rosa
+* Villa Victoria
+* Tupiza Nucleo 40
+* 2 de Agosto
+* Nueva Esperanza
+* San Julian
+* San Martin
+* 17 de Agosto
+* 1 de Mayo
+* 2 de Marzo
+* 3 de Mayo
+* 6 de Agosto
+* El Carmen
+* Nueva Jordania Nucleo 27
+* Flor del Valle
+* Florida
+* Mejillones
+* Monte Verde
+* Nucleo 4 Totora
+* 24 de Septiembre
+* Nueva Union
+* Puente Topater
+* San Andres
+* San Lorenzo
+* San Miguelito
+* Villa Nueva
+* Area Cinco
+* La Asunta
+* Barrio Lindo Santa Fe
+* Litoral
+* Los Angeles
+* Bergel
+* Monte Libano
+* Ñancahuazu
+* Berlin los Troncos
+* El Espejo
+* Campesina Media Luna
+* Nucleo 6 Gualberto Villarroel
+* Israel Nucleo 8
+* Infiernillo
+* Area 4
+* Patuju
+* Marcelo Quiroga Santa Cruz
+* Villa San Juan
+* San Luis
+* Nucleo 10 Villa Bolivar
+* San Francisco
+* San Isidro
+* Huracan Nucleo 25
+* Nucleo 31 el Porvenir
+* Villa Sinai Nucleo 18
+* Villa Arancivia - 12
+* Nueva Vida Nucleo 14
+* Palmarito
+* Nuevo Palmar
+* Brecha Casarabe
+* Villa San Antonio Nucleo 11
+* Cerrito 10 de Abril
+* Nucleo 21 la Merced
+* Nucleo 68 B Villa Esperanza
+* Nucleo 19 Kantuta
+* Villa Serrano
+* Villa Chayanta
+* Villa Mendez
+* San Juan de la Cruz
+* Nuevo Oriente
+* Limoncito Rio Grande
+* 8 de Septiembre
+* 3 de Junio
+* Santo Domingo
+* La Estrella
+* Potreritos
+* Bolivar
+* La Isla
+* Carmencito
+* La Niña
+* Santa Maria
+* Carmen Viejo
+* Copacabana
+* Santa Barbara Nucleo 51
+* Rio Chico
+* Santa Ana
+* San Jose Obrero
+* Curichali
+* 13 de Junio
+* Cruz del Sur
+* 25 de Mayo
+* Monte Azul I
+* 15 de Agosto
+* Los Tigres
+* Cabeza
+* 16 de Julio N 67
+* 16 de Marzo
+* 17 de Abril
+* 1ro de Julio
+* 2 de Agosto N 66
+* 20 de Julio
+* Bolivar Ii
+* Campo 1
+* Campo 2
+* Campo 3
+* Campo 4
+* Cruce B Casaravi
+* Eduardo Avaroa N 28b
+* El Progreso Nucleo 13
+* La Luna
+* Monte Rico
+* Nucleo 3 Otawa
+* Nucleo 31b Entre Rios
+* Nucleo 70 Segunda Milla
+* Nucleo 76 la Union
+* Nucleo 9 Union Villa Blanca
+* Nueva Frontera
+* Nuevo Amanecer
+* Pedro Murillo Nucleo 44
+* Porvenir 15 de Junio
+* Puerto Pacay
+* San Benito
+* San Miguel Nucleo 17
+* San Pablo
+* San Pedro N 72
+* San Salvador N 38
+* Santa Eliza
+* Vallesito
+* Villa Aroma
+* Villa Hermoso
+* Villa Imperial N 45
+* Villa Imperial N 69
+* Villa Linares
+* Villa Rosario
+* Marisol
+* Nucleo 20 Sebastian Pagador
+* Nuevo Horizonte
+* Oriental N 39
+* Palestina
+* Positos
+* Progreso
+* Senda Nueva
+* Suypacha Nucleo 41
+* Union Progreso
+* El Naranjal
+* San Martin Nucleo 23
+* Nueva Belen
+* Nucleo 13 Valle Nuevo
+* San Jorge
+* San Juan de Villamontes
+* Agua Rica
+* Villa Paraiso
+* Madrecita
+* El Plato
+* Illimani
+* Jerusalen
+* 19 de Agosto
+* El Porvenir
+* Fortin Libertad
+* Nueva Jerusalen
+* San Jose
+{{div col end}}
+
+{| class="wikitable"
+|+ San Julián Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''San Julián''' || {{shade|color=red|72}}% || {{shade|color=red|35}}% || {{Decrease}} -37% || {{shade|color=blue|21}}% || {{shade|color=blue|3}}% || {{Decrease}} -18% || {{shade|color=green|40}}% || {{shade|color=green|56}}% || {{Increase}} +16%
+|-
+| align=left | Santa Cruz || {{shade|color=red|35}}% || {{shade|color=red|21}}% || {{Decrease}} -15% || {{shade|color=blue|13}}% || {{shade|color=blue|4}}% || {{Decrease}} -9% || {{shade|color=green|70}}% || {{shade|color=green|41}}% || {{Decrease}} -29%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ San Julián Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''San Julián''' || {{shade|color=blue|17}}% || {{shade|color=blue|61}}% || {{Increase}} +45% || {{shade|color=green|1}}% || {{shade|color=green|90}}% || {{Increase}} +89% || {{shade|color=red|9}}% || {{shade|color=red|30}}% || {{Increase}} +21%
+|-
+| align=left | Santa Cruz || {{shade|color=blue|67}}% || {{shade|color=blue|79}}% || {{Increase}} +12% || {{shade|color=green|31}}% || {{shade|color=green|91}}% || {{Increase}} +61% || {{shade|color=red|18}}% || {{shade|color=red|33}}% || {{Increase}} +14%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|San Julián Municipality, Santa Cruz}}
+

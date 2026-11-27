@@ -1,0 +1,302 @@
+'''Entre Ríos Municipality''' is the sixth [[Municipalities of Bolivia|municipal section]] of the [[Carrasco Province]] in the [[Cochabamba Department]] in [[Bolivia]]. Its municipal seat is Entre Ríos.
+
+==Government==
+The Mayor of Entre Ríos is Germán Flores Nogales, affiliated with [[United for the Peoples Alliance|United by the People]], who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 49 }}</ref>
+
+Entre Ríos has a municipal council with seven seats, as do all municipalities with populations between 15,001 and 50,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Isaac Homar Condori Yucra || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Alvina Choque Checa''
+|-
+| rowspan="2" | 2 || Member || Arcenia Flores Lazo || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Vidal Condori Jiménez''
+|-
+| rowspan="2" | 3 || Member || José Wálter Orosco Aguilar || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''María Roxmeri García Vásquez''
+|-
+| rowspan="2" | 4 || Member || Arminda Bustamante Catorceno || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Jaime Hidalgo Cornejo''
+|-
+| rowspan="2" | 5 || Member || Pedro Miranda || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Sebastiana Sánchez Bazán''
+|-
+| rowspan="2" | 6 || Member || Aurelia Tancara Flores || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Luis López Torrejón''
+|-
+| rowspan="2" | 7 || Member || TBD || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''TBD''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 49 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 12,124 || 22,187 || 31,550
+|| 45,780
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=4.5 |m5=5.6 |m10=5.5 |m15=5.1 |m20=4.9 |m25=5 |m30=4.7 |m35=3.9 |m40=3.2 |m45=2.5 |m50=1.9 |m55=1.8 |m60=1.3 |m65=0.8 |m70=0.5 |m75=0.3 |m80=0.1 |m85=0.1 |f0=4.4 |f5=5.6 |f10=5 |f15=4.7 |f20=4.9 |f25=5 |f30=4.5 |f35=3.4 |f40=2.8 |f45=2.2 |f50=1.8 |f55=1.4 |f60=1 |f65=0.7 |f70=0.4 |f75=0.2 |f80=0.1 |f85=0.1
+|mmax=6 |fmax=6
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Quechua || 22,621 || 49.4%
+|-
+| Campesino || 2,107 || 4.6%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 38,413 || 83.9% || 23,499 || 74.5%
+|-
+| Quechua || 26,468 || 57.8% || 19,325 || 61.3%
+|-
+| Aymara || 860 || 1.9% || 902 || 2.9%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Chancadora
+* Cruce Chancadora
+* 1 de Mayo
+* Isarzama
+* 9 de Abril
+* 9 de Abril Yapacani
+* Almendrillo
+* Alto Linares
+* Arocagua
+* Arque
+* Ayopaya
+* Los Bravos
+* Rio Blanco
+* Concordia
+* Cotoca
+* Cristo Rey
+* Cruz del Sur
+* El Carmen
+* El Salvador
+* Independiente
+* Nueva Jerusalen
+* Illimani
+* Isarzamita
+* Isla Ichoa
+* Jatun Cienega
+* Villa Loreto
+* Loritos
+* Los Amigos
+* Los Angeles
+* Manco Kapac I
+* Manco Kapac Iii
+* Manco Kapac Ii
+* 22 de Mayo
+* Monte Rico
+* Morales
+* Nuevo Ichoa
+* Nueva Vida
+* Nuevo Amanecer B
+* Nuevo Amanecer D
+* Nuevo Horizonte
+* Oriental
+* Parotani
+* Pichacani
+* Playa Alta
+* Puerto Andino
+* Puerto Cotaigaita
+* Puerto Ichilo
+* Puerto Ramos
+* Quillacollo
+* Rio Blanco Agrario
+* Rodeo Chico
+* Rumi Tambo
+* Sacaba
+* Sajta
+* San Benito
+* San Jose
+* San Salvador
+* San Severino
+* Santa Barbara
+* Santa Isabel
+* Santa Rosita
+* Tercera Linares
+* Trujillo
+* Tunari
+* Urkupiña
+* Villa Ingavi
+* Villa Union
+* 25 de Abril
+* Amboro
+* Manantial (Central Bulo Bulo)
+* Entre Rios
+* Manco Kapac
+* 10 de Marzo
+* 16 de Julio
+* Sindicato 23 de Marzo Ichoa (Central Bulo Bulo)
+* 3 de Mayo
+* Alonzo de Ibañez
+* Caripuyo
+* Bulo Bulo
+* Lauca Eñe (Central Bulo Bulo)
+* Monte Verde
+* Nuevo Amanecer A
+* Palmasola
+* Tupac Katari
+* Villa Fatima
+* Kori Punku
+* 24 de Septiembre
+* 6 de Agosto
+* Andino
+* Cerro Verde
+* La Loma
+* Monte Carmelo
+* Nueva Esperanza
+* Segunda Volcan
+* Cooperativa Litoral
+* Rodeo Sacaba
+* Puerto Flores
+* Nuevo Paraiso
+* Alto Canada
+* Alto Florida
+* Isla 2
+* Ichoa C
+* Nuevo Cañadon
+* Juvenil
+* Monte Sinai
+* Rio Hondo
+* 2da Montesenai
+* 18 de Septiembre
+* Patuju
+* Alto Israel
+* Machu Pijchu
+* Churro Alto
+* Bañado Ichilo
+* Villa Imperia
+* Bananeros Bulo Bulo
+* San Mateo
+* Marazal
+* Monte Rey
+* Nueva Canan
+* Bella Vista
+* 11 de Enero
+* 18 de Marzo A
+* 19 de Marzo
+* 2 de Agosto
+* 23 de Marzo Avaroa
+* Agro Forestal 1ro de Mayo
+* Alto Villa Flores
+* Banagon
+* Cerro Blanco
+* Cooperativa Ichoa
+* Cristal Mayu
+* Cruce Palmar
+* El Palmar A
+* El Palmar B
+* Emanuel
+* Entre Rios Viejo
+* Gualberto Villarroel 1
+* Gualberto Villarroel 2
+* Ichoita
+* Las Pachas
+* Nueva Alianza
+* Nueva Florida
+* Nuevo Amanecer Katari
+* Palmar 2 Grupo
+* Pampa Verde
+* Paucar
+* Piedra Grande
+* San Miguel A
+* San Miguel B
+* San Silvestre
+* Segunda Linares
+* Tres Cañadas
+* Tupac Amaru
+* Unidas
+* Villa Union Chico
+* Palcamayu
+* 12 de Septiembre
+* 10 de Febrero
+* Villa Montes
+* Caraguata
+* Nueva Ascencion
+* Nueva Belen
+* Sindicato Iii Volcan
+* Sindicato 1ra Volcan
+* Primera Volcan
+* Sindicato Segunda Volcan
+* Sindicato Volcan Rio Blanco
+* Sindicato 6 de Agosto
+* Sindicato Valle Grande A
+* Sindicato Valle Grande B
+* Sindicato Valle Grande
+* Sindicato 14 de Septiembre
+* Sindicato Ichoa B
+* Alto Ichoa A
+* San Miguel
+{{div col end}}
+
+{| class="wikitable"
+|+ Entre Ríos Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Entre Ríos''' || {{shade|color=red|69}}% || {{shade|color=red|41}}% || {{Decrease}} -28% || {{shade|color=blue|54}}% || {{shade|color=blue|15}}% || {{Decrease}} -39% || {{shade|color=green|55}}% || {{shade|color=green|56}}% || {{Increase}} +0%
+|-
+| align=left | Cochabamba || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -16% || {{shade|color=blue|35}}% || {{shade|color=blue|23}}% || {{Decrease}} -12% || {{shade|color=green|51}}% || {{shade|color=green|38}}% || {{Decrease}} -14%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Entre Ríos Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Entre Ríos''' || {{shade|color=blue|22}}% || {{shade|color=blue|44}}% || {{Increase}} +22% || {{shade|color=green|5}}% || {{shade|color=green|90}}% || {{Increase}} +85% || {{shade|color=red|10}}% || {{shade|color=red|40}}% || {{Increase}} +30%
+|-
+| align=left | Cochabamba || {{shade|color=blue|57}}% || {{shade|color=blue|71}}% || {{Increase}} +14% || {{shade|color=green|26}}% || {{shade|color=green|92}}% || {{Increase}} +66% || {{shade|color=red|15}}% || {{shade|color=red|35}}% || {{Increase}} +19%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|Entre Ríos Municipality, Cochabamba}}
+

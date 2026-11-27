@@ -1,0 +1,125 @@
+'''Coipasa Municipality''' is the second [[Municipalities of Bolivia|municipal section]] of the [[Sabaya Province]] in the [[Oruro Department]] in [[Bolivia]]. Its municipal seat is Coipasa.
+
+==Government==
+The Mayor of Coipasa is Willson Franz Pérez Choque, affiliated with Popular Participation, who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 55 }}</ref>
+
+Coipasa has a municipal council with five seats, as do all municipalities with populations up to 15,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Edson Roger Pérez Rojas || rowspan="2" | [[Christian Democratic Party (Bolivia)|Christian Democratic Party (PDC)]]
+|-
+| Alternate || ''Lilian Manuel''
+|-
+| rowspan="2" | 2 || Member || Cecilio Manuel Managuer Mollo || rowspan="2" | Popular Participation (PP)
+|-
+| Alternate || ''TBD''
+|-
+| rowspan="2" | 3 || Member || TBD || rowspan="2" | Jach'a-Jakisa-Sol-Fesorc
+|-
+| Alternate || ''TBD''
+|-
+| rowspan="2" | 4 || Member || Marimar Lisved Manuel Villca || rowspan="2" | [[Christian Democratic Party (Bolivia)|Christian Democratic Party (PDC)]]
+|-
+| Alternate || ''TBD''
+|-
+| rowspan="2" | 5 || Member || Prima Atora Rojas || rowspan="2" | Popular Participation (PP)
+|-
+| Alternate || ''TBD''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 55 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 406 || 616 || 903
+|| 1,406
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=7 |m5=7 |m10=5.6 |m15=4.2 |m20=4.6 |m25=3.7 |m30=4.1 |m35=3.6 |m40=2.3 |m45=2.2 |m50=1.8 |m55=1.8 |m60=1.4 |m65=0.9 |m70=1.2 |m75=0.4 |m80=0.4 |m85=0.2 |f0=6.1 |f5=5.4 |f10=4.6 |f15=3.4 |f20=4.2 |f25=5.3 |f30=3.8 |f35=2.9 |f40=2.8 |f45=2.3 |f50=1.4 |f55=1.1 |f60=1.6 |f65=0.8 |f70=0.9 |f75=0.4 |f80=0.3 |f85=0.1
+|mmax=7 |fmax=6.5
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Aymara || 823 || 58.5%
+|-
+| Quechua || 28 || 2.0%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 1,120 || 79.7% || 747 || 82.7%
+|-
+| Aymara || 364 || 25.9% || 341 || 37.8%
+|-
+| Quechua || 38 || 2.7% || 44 || 4.9%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Coipasa
+* Allituma
+* Panzu
+* Vilacollo
+* Yapu Kkollo
+* Castilluma
+{{div col end}}
+
+{| class="wikitable"
+|+ Coipasa Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Coipasa''' || {{shade|color=red|84}}% || {{shade|color=red|40}}% || {{Decrease}} -45% || {{shade|color=blue|92}}% || {{shade|color=blue|11}}% || {{Decrease}} -81% || {{shade|color=green|99}}% || {{shade|color=green|55}}% || {{Decrease}} -43%
+|-
+| align=left | Oruro || {{shade|color=red|47}}% || {{shade|color=red|33}}% || {{Decrease}} -14% || {{shade|color=blue|29}}% || {{shade|color=blue|12}}% || {{Decrease}} -16% || {{shade|color=green|64}}% || {{shade|color=green|40}}% || {{Decrease}} -24%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Coipasa Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Coipasa''' || {{shade|color=blue|4}}% || {{shade|color=blue|67}}% || {{Increase}} +63% || {{shade|color=green|0}}% || {{shade|color=green|91}}% || {{Increase}} +91% || {{shade|color=red|19}}% || {{shade|color=red|51}}% || {{Increase}} +32%
+|-
+| align=left | Oruro || {{shade|color=blue|53}}% || {{shade|color=blue|68}}% || {{Increase}} +15% || {{shade|color=green|19}}% || {{shade|color=green|92}}% || {{Increase}} +73% || {{shade|color=red|11}}% || {{shade|color=red|32}}% || {{Increase}} +21%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category| }}
+

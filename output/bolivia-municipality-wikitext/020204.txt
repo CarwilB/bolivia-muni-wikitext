@@ -1,0 +1,149 @@
+'''Huarina Municipality''' is the fourth [[Municipalities of Bolivia|municipal section]] of the [[Omasuyos Province]] in the [[La Paz Department]] in [[Bolivia]]. Its municipal seat is Santiago de Huata.
+
+==Government==
+The Mayor of Huarina is Magaly Tania Huanca Chuquimia, affiliated with [[Libre (Bolivia)|We are FREE]], who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 29 }}</ref>
+
+Huarina has a municipal council with five seats, as do all municipalities with populations up to 15,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Marco Antonio Mamani Ceron || rowspan="2" | [[Third System Movement|Third System Movement (MTS)]]
+|-
+| Alternate || ''Maribel Laura Flores''
+|-
+| rowspan="2" | 2 || Member || TBD || rowspan="2" | [[Movement_for_Sovereignty|Movement for Sovereignty (M.P.S.)]]
+|-
+| Alternate || ''Luis Layme Sirpa''
+|-
+| rowspan="2" | 3 || Member || Juan Huanca Yujra || rowspan="2" | [[Christian Democratic Party (Bolivia)|Christian Democratic Party (PDC)]]
+|-
+| Alternate || ''Mónica Tintaya Ticona''
+|-
+| rowspan="2" | 4 || Member || Grover Gutierrez De La Cruz || rowspan="2" | Union for Change (UPC)
+|-
+| Alternate || ''TBD''
+|-
+| rowspan="2" | 5 || Member || Marisol Huanca Castañeta || rowspan="2" | [[Libre (Bolivia)|We are FREE (LIBRE)]]
+|-
+| Alternate || ''Juan Quispe Mamani''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 29 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 8,290 || 7,948
+|| 8,679
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=2.7 |m5=3.9 |m10=4.2 |m15=2.7 |m20=2.6 |m25=2.6 |m30=2.4 |m35=2.9 |m40=2.6 |m45=2.5 |m50=3.2 |m55=3 |m60=3.1 |m65=2.6 |m70=2 |m75=2.1 |m80=1.2 |m85=0.7 |f0=2.7 |f5=3.9 |f10=3.9 |f15=3.3 |f20=2.8 |f25=3 |f30=2.9 |f35=3 |f40=3 |f45=3.1 |f50=3.8 |f55=3.4 |f60=3.8 |f65=3.2 |f70=2.7 |f75=2.2 |f80=1.2 |f85=1
+|mmax=4.5 |fmax=4
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Aymara || 6,660 || 76.7%
+|-
+| Campesino || 572 || 6.6%
+|-
+| Unspecified Indigenous || 115 || 1.3%
+|-
+| Indígena || 106 || 1.2%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 7,150 || 82.4% || 5,742 || 72.2%
+|-
+| Aymara || 6,646 || 76.6% || 6,452 || 81.2%
+|-
+| Quechua || 101 || 1.2% || 98 || 1.2%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Antacollo
+* Apuvillqui
+* Coromata Alta
+* Coromata Baja
+* Coromata Media
+* Cota Cota Alta
+* Cota Cota Baja
+* Pairumani
+* Quimsachata
+* Samancha
+* Sipe Sipe
+* Sorejapa
+* Tairo
+* Utavi
+* Huarina
+* Icrana
+* Berenguela
+* Mocomoco
+* Sankajawira Chico
+* Utavi Cuyahuani
+* Cuyahuani
+* Isla Cojata
+* Copancara
+* Centro Copancara
+* Kowiri
+* Wiscantia
+{{div col end}}
+
+{| class="wikitable"
+|+ Huarina Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Huarina''' || {{shade|color=red|73}}% || {{shade|color=red|47}}% || {{Decrease}} -26% || {{shade|color=blue|65}}% || {{shade|color=blue|18}}% || {{Decrease}} -46% || {{shade|color=green|46}}% || {{shade|color=green|31}}% || {{Decrease}} -14%
+|-
+| align=left | La Paz || {{shade|color=red|46}}% || {{shade|color=red|32}}% || {{Decrease}} -15% || {{shade|color=blue|24}}% || {{shade|color=blue|10}}% || {{Decrease}} -14% || {{shade|color=green|48}}% || {{shade|color=green|27}}% || {{Decrease}} -22%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Huarina Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Huarina''' || {{shade|color=blue|12}}% || {{shade|color=blue|46}}% || {{Increase}} +34% || {{shade|color=green|1}}% || {{shade|color=green|85}}% || {{Increase}} +84% || {{shade|color=red|2}}% || {{shade|color=red|19}}% || {{Increase}} +18%
+|-
+| align=left | La Paz || {{shade|color=blue|54}}% || {{shade|color=blue|72}}% || {{Increase}} +18% || {{shade|color=green|22}}% || {{shade|color=green|91}}% || {{Increase}} +69% || {{shade|color=red|10}}% || {{shade|color=red|29}}% || {{Increase}} +19%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|Huarina Municipality}}
+

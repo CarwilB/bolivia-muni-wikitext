@@ -1,0 +1,420 @@
+'''Puerto Villarroel Municipality''' is the fifth [[Municipalities of Bolivia|municipal section]] of the [[Carrasco Province]] in the [[Cochabamba Department]] in [[Bolivia]]. Its municipal seat is Puerto Villarroel. It is the most populous municipality in [[Carrasco Province]].<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download| date = 2025}}</ref>
+
+==Government==
+The Mayor of Puerto Villarroel is Limber Cossío Arnez, affiliated with [[United for the Peoples Alliance|United by the People]], who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 49 }}</ref>
+
+Puerto Villarroel has a municipal council with nine seats, as do all municipalities with populations between 50,001 and 75,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Marilín Rodríguez Núñez || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Wilson Jorge Cala Escalante''
+|-
+| rowspan="2" | 2 || Member || Marco Antonio Fuentes Ríos || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Mary Luz Carballo Pillco''
+|-
+| rowspan="2" | 3 || Member || Margarita Tarifa Almazana || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Elmer Pereyra Tordoya''
+|-
+| rowspan="2" | 4 || Member || Bernardino Céspedes || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Lourdes Paulina Medrano Rosas''
+|-
+| rowspan="2" | 5 || Member || Sofía Chambi Kanchi || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Isidro Aldunate Silvestre''
+|-
+| rowspan="2" | 6 || Member || Evo Mancilla Mamani || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Rosario Acarapi Ricaldi''
+|-
+| rowspan="2" | 7 || Member || Sara Fuentes || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Rogelio Pontejo Escóbar''
+|-
+| rowspan="2" | 8 || Member || Hernán Cruz Vega || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Evelín Espinoza Fringido''
+|-
+| rowspan="2" | 9 || Member || Mario Arce Galarza || rowspan="2" | [[Patria Alliance|Patria Alliance (Unity for the Homeland) (PATRIA-UNIDOS)]]
+|-
+| Alternate || ''Norma Rojas Cartagena''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 49 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 24,720 || 40,790 || 46,627
+|| 64,595
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=4.5 |m5=5.7 |m10=5.5 |m15=4.9 |m20=5.3 |m25=5.1 |m30=4.5 |m35=3.7 |m40=3.1 |m45=2.4 |m50=2 |m55=1.8 |m60=1.4 |m65=1 |m70=0.6 |m75=0.3 |m80=0.1 |m85=0.1 |f0=4.5 |f5=5.4 |f10=5.2 |f15=4.6 |f20=4.9 |f25=4.9 |f30=4.2 |f35=3.3 |f40=2.8 |f45=2.1 |f50=1.8 |f55=1.4 |f60=1.2 |f65=0.8 |f70=0.4 |f75=0.3 |f80=0.1 |f85=0.1
+|mmax=6 |fmax=5.5
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Quechua || 34,732 || 53.8%
+|-
+| Campesino || 3,770 || 5.8%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 53,500 || 82.8% || 33,480 || 71.8%
+|-
+| Quechua || 39,188 || 60.7% || 28,261 || 60.6%
+|-
+| Aymara || 1,241 || 1.9% || 1,173 || 2.5%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Puerto Villarroel
+* Paraiso
+* Palmeras
+* Capinota
+* Illimani
+* Villa Esperanza
+* San Marcos
+* Trinitario
+* Valle Ivirza
+* Consejo Indigena Yuracare
+* Anarancho 2
+* Pampa Grande
+* Norte Islas
+* Independencia
+* Puerto Chimore
+* San Jose del Norte
+* Siete Islas
+* Senda Vi
+* Senda 2 de Agosto
+* Yaracare
+* 21 de Julio
+* La Planchada
+* Gualberto Villarroel
+* Lagunillas
+* Galindo
+* Villa 14 de Septiembre
+* Villa Victoria
+* Villa Nueva
+* Jichi
+* Bia Recuate
+* Belen
+* Horizonte Primera
+* Tco Agrofprofasi
+* Intercultural Union
+* Tajibos
+* Ivirgarzama
+* Nazareno Primero
+* Islas Norte
+* 3 Pozos
+* Alto Pucara
+* Barrientos
+* 11 de Enero
+* Bello Horizonte
+* Bolivar
+* Calamarca
+* Chasqui
+* Chimboco A
+* Chimboco B
+* Cotoca Norte
+* Esmeralda
+* Libertad
+* Mariscal Santa Cruz
+* Nuevo Amanecer
+* Peligro
+* Porky Limitada
+* Porvenir
+* Pinto
+* Prolongacion Santa Fe
+* Sajta Palmar
+* San Joaquino
+* San Pedro
+* San Ramon
+* Sebastian Pagador
+* Siglo XX
+* Sucre
+* Sud Chichas
+* Vacas
+* Topater
+* San Pablo
+* Troncal
+* Tunari
+* Tuti Mayu
+* Ucuchi
+* Valle Sajta
+* Valle Tunari
+* Valle Sacta (Disperso)
+* Monte Carlo
+* Nueva Estrella
+* Villa San Flores
+* Tamborada A-2
+* San Juaquin Jaywayco
+* Urkupiña
+* San Juan
+* Bolivar B
+* Cuartel Umopar Naval
+* Nuevo Horizonte
+* Curichi
+* Villa Verde B
+* Islas Comunitarias
+* 9 de Abril
+* Agroindustrial Sacta
+* Bella Vista
+* Daza Ordanza
+* San Andres
+* Alalay Valle Hermoso
+* Villa Cristal
+* Tamborada A - 1
+* Bermejo
+* Cachi Cachi
+* Media Luna
+* San Benito
+* Puerto Bolivar
+* Recta Ivirgarzama
+* Titicaca
+* Islas Malvinas
+* Remedios Kollpas
+* Cotoca
+* Villa Vista
+* 24 de Junio
+* Alto Tunari
+* Cerro Verde B
+* 6 de Mayo
+* Valle Ivirgarzama
+* Kollasuyo
+* Mariposas
+* San Antonio
+* Villa Verde
+* San Luis
+* Mariposas
+* Paraiso
+* Padilla A
+* 2 de Agosto
+* Alto Paraiso A
+* Alto San Pablo
+* Antofagasta Chica
+* Arani
+* Arco Iris
+* Avaroa
+* Ayopaya
+* Camargo
+* Cerro Verde
+* Curabamba
+* Colomi
+* Inca Roca
+* Ideal
+* Sajama
+* Poster Valle
+* Tamborada A-3
+* Juventud
+* Linares
+* Litoral
+* A Mariposas
+* Mariscal Santa  Cruz
+* Monterrey
+* Nueva Alianza
+* Litoral A
+* Palmitos
+* Progreso
+* Sacaba
+* San Carlos
+* San Julian
+* San Marcos
+* San Martin A
+* San Miguel
+* Suipacha
+* Tupiza
+* Ustariz
+* Valle Hermoso B
+* Villa Azurduy
+* Villa Nueva
+* Villa Pucara
+* Villa Rosario A
+* Villa Rosario B
+* Villa Verde (Central Senda 5)
+* Villazon
+* Florida
+* Primer Ingavi
+* Rosario A
+* Rosario B
+* Salvador
+* Antofagasta B
+* Alto Chijini
+* Rincon Valle Alto
+* Senda Vi
+* Senda Cinco
+* Senda Vii
+* German Busch
+* Nor Chichas
+* Nueva America
+* San Juan
+* Villa Rosario
+* Ingavi A
+* Señor Santiago
+* Villa San Pablo
+* Union Pariso
+* San Martin B
+* Muyu Pampa
+* Lagunillas
+* 1 de Mayo
+* Loma Alta
+* Villa Montes Florida
+* Antofagasta A
+* Quiroga B
+* Valle Hermoso A
+* Villa Montes
+* Barrientos
+* Buena Vista
+* Solitario
+* Urkupiña
+* 26 de Septiembre
+* La Florida - Vueltadero
+* 14 de Septiembre
+* 2 de Marzo
+* 24 de Septiembre
+* 9 de Agosto
+* Agua Rica
+* Bolivar
+* Simon Bolivar
+* Buena Vista
+* Capinota
+* Copacabana
+* Gualberto Villarroel
+* Litoral
+* Inquisivi
+* Israel A
+* Israel B
+* Israel
+* Manantial A
+* Manantial B
+* Miraflores
+* Nueva Zabala
+* Primer Bustillos
+* Puerto Rico
+* Unidas Quillabamba
+* Sacta Chico
+* Sacta Nueva
+* San Antonio
+* San Isidro A
+* San Jorge
+* Santa Fe
+* San Lucas
+* Santa Rosa
+* Transversal
+* Sindicato Transversal
+* Valle Central
+* Valle Ivirza
+* Villa Verde (Central Senda 5)
+* Villa Imperial
+* Valle Sacta
+* Villa Tamborada
+* Santa Ana D
+* Tamborada A-3
+* Tamborada B
+* 12 de Julio
+* Ingavi Segunda
+* Villa Rosario
+* Carmen Santibañez
+* Maldonado
+* 1 de Agosto
+* 16 de Julio
+* 3 Estrellas
+* Jose Maria Linares
+* Segunda Saavedra
+* Sorpresa
+* Tarata A
+* Valle Hermoso
+* Villa Cristal
+* Condor
+* Hermanos Ledezma
+* Monte Sinai
+* Nueva Belen
+* Tarija
+* Poblacion Villa Zabala
+* Villa Veronica
+* 3o Grupo Valle Hermoso
+* San Rafael
+* San Domingo
+* 25 de Julio
+* Santa Ana
+* Junta Vecinal Villa Verde
+* Sandicato Valle Alto
+* Cornelio Saavedra
+* 12 Estrellas
+* Alianza
+* Guarayos
+* Avaroa
+* Cerro Verde
+* San Salvador
+* Nueva Jerusalen
+* Primero de Mayo
+* San Lorenzo
+* Lupe Lupe
+* 6 de Agosto
+* Nazareno 2
+* San Isidro B
+{{div col end}}
+
+{| class="wikitable"
+|+ Puerto Villarroel Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Puerto Villarroel''' || {{shade|color=red|69}}% || {{shade|color=red|44}}% || {{Decrease}} -25% || {{shade|color=blue|54}}% || {{shade|color=blue|19}}% || {{Decrease}} -35% || {{shade|color=green|35}}% || {{shade|color=green|40}}% || {{Increase}} +5%
+|-
+| align=left | Cochabamba || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -16% || {{shade|color=blue|35}}% || {{shade|color=blue|23}}% || {{Decrease}} -12% || {{shade|color=green|51}}% || {{shade|color=green|38}}% || {{Decrease}} -14%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Puerto Villarroel Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Puerto Villarroel''' || {{shade|color=blue|18}}% || {{shade|color=blue|43}}% || {{Increase}} +25% || {{shade|color=green|4}}% || {{shade|color=green|90}}% || {{Increase}} +86% || {{shade|color=red|7}}% || {{shade|color=red|36}}% || {{Increase}} +29%
+|-
+| align=left | Cochabamba || {{shade|color=blue|57}}% || {{shade|color=blue|71}}% || {{Increase}} +14% || {{shade|color=green|26}}% || {{shade|color=green|92}}% || {{Increase}} +66% || {{shade|color=red|15}}% || {{shade|color=red|35}}% || {{Increase}} +19%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|Puerto Villarroel Municipality}}
+

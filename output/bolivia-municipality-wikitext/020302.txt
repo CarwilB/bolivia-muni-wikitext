@@ -1,0 +1,245 @@
+'''Caquiaviri Municipality''' is the second [[Municipalities of Bolivia|municipal section]] of the [[Pacajes Province]] in the [[La Paz Department]] in [[Bolivia]]. Its municipal seat is Caquiaviri. It is the most populous municipality in [[Pacajes Province]].<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download| date = 2025}}</ref>
+
+==Government==
+The Mayor of Caquiaviri is Froilán Mamani Choque, affiliated with [[Movement_for_Sovereignty|Movement for Sovereignty]], who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 30 }}</ref>
+
+Caquiaviri has a municipal council with seven seats, as do all municipalities with populations between 15,001 and 50,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Rebeca Judith Candia Tarqui || rowspan="2" | We Will Win (VENCEREMOS)
+|-
+| Alternate || ''José Mamani Colque''
+|-
+| rowspan="2" | 2 || Member || Medardo Suntura Choque || rowspan="2" | Together to the Call of the People (JALLALLA LP)
+|-
+| Alternate || ''TBD''
+|-
+| rowspan="2" | 3 || Member || Edgar Nina Ancasi || rowspan="2" | [[Movement_for_Sovereignty|Movement for Sovereignty (M.P.S.)]]
+|-
+| Alternate || ''Juana Tambo Carlo''
+|-
+| rowspan="2" | 4 || Member || María Julia Mamani Mayta || rowspan="2" | [[Movement_for_Sovereignty|Movement for Sovereignty (M.P.S.)]]
+|-
+| Alternate || ''Ronal Chuqui Condori''
+|-
+| rowspan="2" | 5 || Member || TBD || rowspan="2" | [[Movement_for_Sovereignty|Movement for Sovereignty (M.P.S.)]]
+|-
+| Alternate || ''Sebastián Zegarra Huiza''
+|-
+| rowspan="2" | 6 || Member || Lucio Garay || rowspan="2" | [[es:Nueva Generación Patriótica|New Patriotic Generation (NGP)]]
+|-
+| Alternate || ''Eudosia Patzi Ticona''
+|-
+| rowspan="2" | 7 || Member || Martha Apaza Choque || rowspan="2" | [[es:Nueva Generación Patriótica|New Patriotic Generation (NGP)]]
+|-
+| Alternate || ''Luis Condori Huchani''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 30 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 10,207 || 11,901 || 14,687
+|| 15,570
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=3.6 |m5=4.6 |m10=5.2 |m15=3.9 |m20=3.1 |m25=3.3 |m30=2.7 |m35=3.1 |m40=2.9 |m45=2.7 |m50=2.9 |m55=2.8 |m60=2.7 |m65=2.1 |m70=2 |m75=1.3 |m80=0.7 |m85=0.8 |f0=3.1 |f5=4.7 |f10=4.8 |f15=3.5 |f20=3.3 |f25=3.1 |f30=2.7 |f35=2.8 |f40=2.9 |f45=3 |f50=2.9 |f55=2.8 |f60=2.7 |f65=2.3 |f70=1.8 |f75=1.4 |f80=0.9 |f85=0.9
+|mmax=5.5 |fmax=5
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Aymara || 11,663 || 74.9%
+|-
+| Campesino || 1,000 || 6.4%
+|-
+| Originario || 387 || 2.5%
+|-
+| Indígena || 234 || 1.5%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 13,159 || 84.5% || 11,265 || 76.7%
+|-
+| Aymara || 11,150 || 71.6% || 11,052 || 75.3%
+|-
+| Quechua || 153 || 1.0% || 150 || 1.0%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Aypa Paruyo
+* Colque Baja
+* Contorno Bajo
+* Jirapi Tuniscota
+* Kalla Centro
+* Kalla Llallagua
+* Karhumaya
+* Laura Jayuma
+* Llimphi Ajawiri Uma
+* Llimphi Charcata
+* Caquiaviri
+* Aypa Chullunkhayani
+* Contorno Arriba
+* Ejra
+* Huaraca
+* Kjari Alta
+* Kjari Baja
+* Llimphi Juquira
+* Jiraphi Alta
+* Arumtamaya
+* Colque Alta
+* Chipanamaya
+* Janko Amaya
+* Pucamaya
+* Cambalache
+* Chiarhiscata
+* Tacupa
+* Janko Marka
+* Jankho Jakke
+* Ninoca
+* Laura
+* Antatia
+* Laramcota
+* Llujturi
+* Nuñujani
+* Suruchata
+* Wencalla
+* Querarama
+* Copatamaya
+* Lanquiri
+* Rosa Pata
+* San Crispin
+* Pallcoma
+* Mikani
+* Huichuraya
+* Japuma
+* Quiswarani
+* Achiri
+* Tacagua
+* Huancarama
+* Jankho Marca Cala Cotana Viluyo Kapusiña
+* Collana
+* Casquiri
+* Lupi Irana
+* Kala Hirana
+* Sopocachi
+* Chipcata
+* Wichinca
+* Wincuraya
+* Añufaya
+* Marquirivi
+* Quiwatanka
+* Siquikipaya
+* Okoma
+* Pinuta
+* Karlaqi
+* Pocoyo
+* Ichacoma
+* Jihuacuta
+* Aypa Yauruta
+* Aypa Jacokata
+* Wisamaya
+* Suramaya
+* Mapa Salinas
+* Acero Marca
+* Huallatiri
+* Laura Mamanica
+* Kasillunca
+* Juntutamaya
+* Laura Afituni
+* Kallaramaya
+* Toloco
+* Tunquipa
+* Chojñapampa
+* Umala Alta
+* Umala Baja
+* Vichaya Primero
+* Vichaya Primera
+* Vichaya Tercera
+* Vichaya
+* Jirapi Bajo
+* Jirapi Chico
+* Villa Anta Zona Baja
+* Anta Zona Centro A
+* Villa Anta
+* Villa Anta
+* Jankho Callani
+* Chucanaqui
+* Villa Anta Zona Alta 1
+* Machacamarca
+* Tanca Tanca Challuyo
+* Chocorosi
+* Tiviñoso
+* Guanco Alta Calapaillo
+* Chalullo
+* Antaquira
+* Milluni
+* Milluni Llaullinca
+* Pujsani
+* Laura Lloko Lloko
+* Ajnocollo
+* Huacuyo
+* Jiska Tinkachi
+* Ayllu Central Tinkachi
+{{div col end}}
+
+{| class="wikitable"
+|+ Caquiaviri Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Caquiaviri''' || {{shade|color=red|91}}% || {{shade|color=red|75}}% || {{Decrease}} -16% || {{shade|color=blue|74}}% || {{shade|color=blue|28}}% || {{Decrease}} -46% || {{shade|color=green|57}}% || {{shade|color=green|47}}% || {{Decrease}} -10%
+|-
+| align=left | La Paz || {{shade|color=red|46}}% || {{shade|color=red|32}}% || {{Decrease}} -15% || {{shade|color=blue|24}}% || {{shade|color=blue|10}}% || {{Decrease}} -14% || {{shade|color=green|48}}% || {{shade|color=green|27}}% || {{Decrease}} -22%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Caquiaviri Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Caquiaviri''' || {{shade|color=blue|1}}% || {{shade|color=blue|21}}% || {{Increase}} +19% || {{shade|color=green|0}}% || {{shade|color=green|83}}% || {{Increase}} +83% || {{shade|color=red|1}}% || {{shade|color=red|17}}% || {{Increase}} +16%
+|-
+| align=left | La Paz || {{shade|color=blue|54}}% || {{shade|color=blue|72}}% || {{Increase}} +18% || {{shade|color=green|22}}% || {{shade|color=green|91}}% || {{Increase}} +69% || {{shade|color=red|10}}% || {{shade|color=red|29}}% || {{Increase}} +19%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|Caquiaviri Municipality}}
+

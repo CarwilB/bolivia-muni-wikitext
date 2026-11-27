@@ -1,0 +1,390 @@
+'''San Pedro de Buena Vista Municipality''' is the first [[Municipalities of Bolivia|municipal section]] of the [[Charcas Province]] in the [[Potosí Department]] in [[Bolivia]]. Its municipal seat is San Pedro. San Pedro de Buena Vista Municipality is the larger and more populous of the two municipalities in [[Charcas Province]].
+
+==Government==
+The Mayor of San Pedro de Buena Vista is Edwin Arancibia Orihuela, affiliated with [[Third System Movement|Third System Movement]], who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 60 }}</ref>
+
+San Pedro de Buena Vista has a municipal council with seven seats, as do all municipalities with populations between 15,001 and 50,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Rebeca Sánchez Lima || rowspan="2" | [[Third System Movement|Third System Movement (MTS)]]
+|-
+| Alternate || ''Romario Vizalla Churata''
+|-
+| rowspan="2" | 2 || Member || Nelly Gutiérrez Sejas || rowspan="2" | [[Christian Democratic Party (Bolivia)|Christian Democratic Party (PDC)]]
+|-
+| Alternate || ''Juvenal Flores Tupari''
+|-
+| rowspan="2" | 3 || Member || Eulogio Mamani Flores || rowspan="2" | [[Social_Alliance|Social Alliance (A.S.)]]
+|-
+| Alternate || ''Flora Mamani Choque''
+|-
+| rowspan="2" | 4 || Member || Guillermo Aguilar Montan || rowspan="2" | [[Third System Movement|Third System Movement (MTS)]]
+|-
+| Alternate || ''TBD''
+|-
+| rowspan="2" | 5 || Member || Eliana Mareño Lancea || rowspan="2" | Consejo de Ayllus Originarios de Potosí (CAOP)
+|-
+| Alternate || ''Alfredo Choque Calani''
+|-
+| rowspan="2" | 6 || Member || Geobana Cusimamani Mamani || rowspan="2" | [[Third System Movement|Third System Movement (MTS)]]
+|-
+| Alternate || ''Raúl Quillaguamán Chávez''
+|-
+| rowspan="2" | 7 || Member || Beatriz Porco Saca || rowspan="2" | [[Patria Alliance|Patria Alliance (Unity for the Homeland) (PATRIA-UNIDOS)]]
+|-
+| Alternate || ''Roberto Choque García''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 60 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 22,005 || 27,639 || 30,012
+|| 28,416
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=5 |m5=6.2 |m10=6.4 |m15=4.4 |m20=4 |m25=3.6 |m30=3.1 |m35=2.7 |m40=2.9 |m45=2.6 |m50=2.6 |m55=2.2 |m60=2.1 |m65=1.8 |m70=1.4 |m75=0.9 |m80=0.5 |m85=0.4 |f0=4.8 |f5=5.7 |f10=5.8 |f15=4 |f20=3.2 |f25=2.5 |f30=2.3 |f35=2.1 |f40=2.5 |f45=2.3 |f50=2.1 |f55=2.1 |f60=2.1 |f65=1.7 |f70=1.5 |f75=1.1 |f80=0.6 |f85=0.7
+|mmax=6.5 |fmax=6
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Quechua || 22,176 || 78.0%
+|-
+| Campesino || 1,348 || 4.7%
+|-
+| Unspecified Indigenous || 610 || 2.1%
+|-
+| Combinación de conceptos de NPIOC || 475 || 1.7%
+|-
+| Indígena || 331 || 1.2%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Quechua || 23,887 || 84.1% || 22,227 || 74.1%
+|-
+| Spanish || 15,145 || 53.3% || 11,516 || 38.4%
+|-
+| Aymara || 2,758 || 9.7% || 3,325 || 11.1%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Chiñata
+* Vaqueria
+* Banduriri -Huayqueyapu
+* Sacana
+* Coral Khasa - Jatun Jila
+* Keracochi
+* Chiaraque
+* Jatun Jila - Jatun Jila
+* Jancoyo
+* Quinamara -Sub Quinamara
+* San Pedro de Buena Vista
+* Sillaraya
+* Sinto -Sacana
+* Misikuni
+* Nazakara
+* Chacoma
+* Juchuyjila
+* Santa Maria
+* Cala Cala - Jurinsaya
+* Lacaya
+* Coticotini
+* Parihuana
+* Candariri
+* Capitan Pampa
+* Cararia
+* Charahuayto
+* Chawarani
+* Chirimira
+* Chuquibamba
+* Collana
+* Cruz Ckasa
+* Huacapi
+* Huaychayapu
+* Janko Qala
+* Jatun Jila
+* Llallaguani
+* Llavini
+* Orka
+* Palestina
+* Choroma
+* Pasopaya
+* Paucachi
+* Pihipini
+* Queñuma
+* Sajpaya
+* Sicoya
+* Sikiri
+* Simanto
+* Socayani
+* Tarka
+* Tola Tola
+* Umphu
+* Kuchu Rancho
+* Taca Copa
+* Payacari
+* Pumiri
+* Cayarani -Sub Luquipampa
+* Condor Cuchu
+* Banduriri
+* Challa Challa
+* Collana Baja
+* Huaraca
+* Socosani
+* A la Cruz -Sub Micani
+* Vicuñiri
+* Chari Chari
+* Viscachani
+* Cayarani -Sub Luquipampa
+* Pocoatillo
+* Cala Pequeña -Sub Cala Pequeña
+* Lupimarca -Sub Cala Pequeña
+* Chuacollo
+* Irpoma -Sub Cala Pequeña
+* Condor Naza
+* Suarani
+* Micani
+* Tanga Tanga
+* Laqa Laqa
+* Cruz Pampa
+* Capillani
+* Humaje
+* Cala Chicota
+* Cabrini
+* Camata
+* Charoque
+* Chullpa
+* Condor Pampa
+* Coyo Coyo
+* Huari Pampa
+* Ipakori
+* Ipote
+* Jantha Khora
+* Jerereka
+* Kaucari
+* Llavini
+* Machacamarca
+* Matariri
+* Mosoj Questa
+* Ojra
+* Osco Osconi
+* Pallacachi
+* Quicha Quicha
+* Samoma
+* Sivingani
+* Tipa Tipa
+* Ulupiquiri
+* Umachu
+* Aracani
+* Allpaca
+* Suragula Chico
+* Saca Saca -Haciendas
+* Corata - Sacabamba
+* Cruz Pata - Suragua
+* Pocoatillo
+* Sacabamba
+* Tayani
+* Chuacollo
+* Viluyo
+* Cruz Villque
+* Lupiquipa
+* Jachuyo
+* Caimani
+* Condor Naza
+* Huauqueni
+* Laqa Laqa
+* Ichuntasi
+* Atacari
+* Calasaya
+* Canirawa
+* Chincherani
+* Cotata
+* Cuisawani
+* Culliri
+* Jantaniso
+* Laphia
+* Lipis Caima
+* Lujo
+* Moscari
+* Percata
+* Pucara
+* Suicoma
+* Suragua
+* Toco Toco
+* Totorani
+* Escalera
+* Chachacomani
+* Pecaña
+* Ninachata
+* Alto Loma -Orckobamba
+* Chari Chari
+* Chuñojroma
+* Warjata -Chari Chari
+* Waycuta -Chari Chari
+* Mamania -Sub Mamania
+* Larqiri
+* Alto Loma
+* Amutara
+* Carpani
+* Caspi Cancha
+* Cayancas
+* Challoma
+* Chawarani
+* Duraznillo
+* Huaychayapu
+* Huaykuta
+* Huancarani
+* Ichurata
+* Ilili
+* Lluchu
+* Orka
+* Pailota
+* Queñuani
+* San Marcos
+* Sayaga
+* Vilacota
+* Larqueri
+* Cusumi
+* Chiñata
+* Calachaca
+* Chiro Kasa
+* Chiru Cuchu
+* Chiaraque
+* Jachacoro
+* Lankaja
+* Condor Naza
+* Morocoyo
+* Alpacani
+* Picharaya -Sub  Chiro
+* Rio Ñequeta
+* Limaya
+* Santa Maria
+* Takahuani
+* Toracari
+* Llanuma
+* Ñequeta -Sub  Coacari
+* Japo
+* Poetera
+* Jachoyu Ii
+* Jancoyo Grande
+* Alcalaca
+* Condor Cuchu
+* Chuquicota
+* Baltazar
+* Cayastia
+* Coacari
+* Condoriri
+* Escoma
+* Hornouta
+* Jachacalla
+* Lloqueta
+* Lulhitapa
+* Moro Qhoyo
+* Pacachani
+* Paqueri
+* Phararia
+* Saucini
+* Tola Tola
+* Vilacala
+* Vilacota
+* Aguas Calientes
+* Serke
+* Ackoyo
+* Seke
+* Cusumi
+* Challaje -Sub Chirocari
+* Caravillque
+* Huayllas
+* Ipika
+* Pampa Ochojchi
+* Cacomi
+* Viluyo
+* Koña Koña
+* Jancoma
+* Condor Naza
+* Ex Hacienda
+* Lequeleque -Sub Chirocari
+* Huayhuasi
+* Socayapu
+* Jachoyu Ii
+* Cala Chicota
+* Aziruri
+* Chirocari
+* Chullpa
+* Circuyu
+* Cotata
+* Esquencachi
+* Huari Carpa
+* Ipakori
+* Pacachani
+* Pairumani
+* Pisaj Pampa
+* Queñuani
+* Zapacari
+* Chiaraque
+* Caimani
+* Ackoyo
+* Lurucachi
+{{div col end}}
+
+{| class="wikitable"
+|+ San Pedro de Buena Vista Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''San Pedro de Buena Vista''' || {{shade|color=red|93}}% || {{shade|color=red|88}}% || {{Decrease}} -6% || {{shade|color=blue|68}}% || {{shade|color=blue|32}}% || {{Decrease}} -36% || {{shade|color=green|95}}% || {{shade|color=green|87}}% || {{Decrease}} -8%
+|-
+| align=left | Potosí || {{shade|color=red|60}}% || {{shade|color=red|45}}% || {{Decrease}} -15% || {{shade|color=blue|37}}% || {{shade|color=blue|14}}% || {{Decrease}} -23% || {{shade|color=green|68}}% || {{shade|color=green|46}}% || {{Decrease}} -21%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ San Pedro de Buena Vista Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''San Pedro de Buena Vista''' || {{shade|color=blue|2}}% || {{shade|color=blue|17}}% || {{Increase}} +15% || {{shade|color=green|0}}% || {{shade|color=green|71}}% || {{Increase}} +71% || {{shade|color=red|0}}% || {{shade|color=red|6}}% || {{Increase}} +6%
+|-
+| align=left | Potosí || {{shade|color=blue|34}}% || {{shade|color=blue|56}}% || {{Increase}} +22% || {{shade|color=green|9}}% || {{shade|color=green|87}}% || {{Increase}} +78% || {{shade|color=red|7}}% || {{shade|color=red|24}}% || {{Increase}} +17%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|San Pedro de Buena Vista Municipality}}
+

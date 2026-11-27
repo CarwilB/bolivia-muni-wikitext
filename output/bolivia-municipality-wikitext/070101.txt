@@ -1,0 +1,173 @@
+'''Santa Cruz de la Sierra Municipality''' is the first [[Municipalities of Bolivia|municipal section]] of the [[Andrés Ibáñez Province]] in the [[Santa Cruz Department]] in [[Bolivia]]. Its municipal seat is Santa Cruz de la Sierra. It is the most populous municipality in [[Bolivia]].<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download| date = 2025}}</ref>
+
+==Government==
+The Mayor of Santa Cruz de la Sierra is Carlos Manuel Saavedra Saavedrao, affiliated with You, who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 67 }}</ref>
+
+Santa Cruz de la Sierra has a municipal council with eleven seats, as do all department capitals and municipalities with populations over 75,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Laura Luisa Nayar Sosa || rowspan="2" | You (VOS)
+|-
+| Alternate || ''Edgar Álvarez Frías''
+|-
+| rowspan="2" | 2 || Member || Carlos Gustavo Limpias Urenda || rowspan="2" | You (VOS)
+|-
+| Alternate || ''María Víctoria Rosales Pelleschi''
+|-
+| rowspan="2" | 3 || Member || Reina Alicia Condarco Mamani || rowspan="2" | You (VOS)
+|-
+| Alternate || ''Nicolás D'arruda Aguilera''
+|-
+| rowspan="2" | 4 || Member || Marco Antonio Cadena Carignano || rowspan="2" | You (VOS)
+|-
+| Alternate || ''Maribel Ledezma Marin''
+|-
+| rowspan="2" | 5 || Member || Andrea Vaca Barbery || rowspan="2" | You (VOS)
+|-
+| Alternate || ''Juan Carlos Villafuerte Natusch''
+|-
+| rowspan="2" | 6 || Member || José Hugo Antelo Egüez || rowspan="2" | You (VOS)
+|-
+| Alternate || ''Jannet Rivero Albarado''
+|-
+| rowspan="2" | 7 || Member || Nury Valeria Melean Peralta || rowspan="2" | You (VOS)
+|-
+| Alternate || ''Nicolás Menacho Ávila''
+|-
+| rowspan="2" | 8 || Member || Jurgen Carlos Kohlberg Valle || rowspan="2" | You (VOS)
+|-
+| Alternate || ''Karen Atenas Cochamanidis Garces''
+|-
+| rowspan="2" | 9 || Member || Francisco Javier Bánzer Roca || rowspan="2" | First Santa Cruz (PSC)
+|-
+| Alternate || ''María Eisela Alcázar De García''
+|-
+| rowspan="2" | 10 || Member || Melissa Noelia Ramírez Lapaca || rowspan="2" | You (VOS)
+|-
+| Alternate || ''Harry Elías Cruz Hurtado''
+|-
+| rowspan="2" | 11 || Member || TBD || rowspan="2" | You (VOS)
+|-
+| Alternate || ''TBD''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 67 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 709,584 || 1,131,778 || 1,444,425
+|| 1,610,982
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=3.6 |m5=4.8 |m10=4.7 |m15=4.3 |m20=4.6 |m25=4.7 |m30=4.5 |m35=3.9 |m40=3.4 |m45=2.8 |m50=2.3 |m55=1.8 |m60=1.5 |m65=1.1 |m70=0.8 |m75=0.5 |m80=0.2 |m85=0.2 |f0=3.5 |f5=4.6 |f10=4.6 |f15=4.3 |f20=4.7 |f25=4.9 |f30=4.6 |f35=4 |f40=3.4 |f45=2.8 |f50=2.3 |f55=1.9 |f60=1.7 |f65=1.2 |f70=0.9 |f75=0.5 |f80=0.3 |f85=0.3
+|mmax=5 |fmax=5
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Quechua || 42,956 || 2.7%
+|-
+| Aymara || 19,489 || 1.2%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 1,441,148 || 89.5% || 1,009,860 || 69.9%
+|-
+| Quechua || 102,825 || 6.4% || 130,030 || 9.0%
+|-
+| Aymara || 25,983 || 1.6% || 36,062 || 2.5%
+|-
+| Guarani || 11,195 || 0.7% || 14,567 || 1.0%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Santa Cruz de la Sierra
+* Casitas
+* Meson
+* Guadalupe
+* San Lorenzo
+* Villa Flor
+* Cortadera
+* Poresaqui
+* Jorori
+* Tijeras
+* Usuro
+* Las Malvinas
+* Usuri
+* El Cuchi
+* Habra
+* Los Junos
+* Las Pavas
+* Santa Rita
+* El Palmar del Oratorio
+* Canadiense 1
+* Zafranilla
+* Montero Hoyo
+* 12 de Julio
+* Villa Viana
+* Las Peñas
+* Paurito
+* Tipoy
+* Tundy
+{{div col end}}
+
+{| class="wikitable"
+|+ Santa Cruz de la Sierra Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Santa Cruz de la Sierra''' || {{shade|color=red|21}}% || {{shade|color=red|10}}% || {{Decrease}} -11% || {{shade|color=blue|3}}% || {{shade|color=blue|1}}% || {{Decrease}} -2% || {{shade|color=green|76}}% || {{shade|color=green|31}}% || {{Decrease}} -45%
+|-
+| align=left | Santa Cruz || {{shade|color=red|35}}% || {{shade|color=red|21}}% || {{Decrease}} -15% || {{shade|color=blue|13}}% || {{shade|color=blue|4}}% || {{Decrease}} -9% || {{shade|color=green|70}}% || {{shade|color=green|41}}% || {{Decrease}} -29%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Santa Cruz de la Sierra Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Santa Cruz de la Sierra''' || {{shade|color=blue|83}}% || {{shade|color=blue|89}}% || {{Increase}} +6% || {{shade|color=green|44}}% || {{shade|color=green|96}}% || {{Increase}} +52% || {{shade|color=red|23}}% || {{shade|color=red|39}}% || {{Increase}} +16%
+|-
+| align=left | Santa Cruz || {{shade|color=blue|67}}% || {{shade|color=blue|79}}% || {{Increase}} +12% || {{shade|color=green|31}}% || {{shade|color=green|91}}% || {{Increase}} +61% || {{shade|color=red|18}}% || {{shade|color=red|33}}% || {{Increase}} +14%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|Santa Cruz de la Sierra Municipality}}
+

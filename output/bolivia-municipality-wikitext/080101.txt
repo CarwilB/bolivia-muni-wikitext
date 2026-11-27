@@ -1,0 +1,168 @@
+'''Trinidad Municipality''' is the first [[Municipalities of Bolivia|municipal section]] of the [[Cercado Province]] in the [[Beni Department]] in [[Bolivia]]. Its municipal seat is Trinidad. It is the most populous municipality in [[Beni Department]].<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download| date = 2025}}</ref> Trinidad Municipality is the more populous of the two municipalities in [[Cercado Province]], but it covers a smaller area.
+
+==Government==
+The Mayor of Trinidad is Mauricio Barba Iriarte, affiliated with [[Patria Alliance|Patria Alliance (Unity for the Homeland)]], who was elected in the [[2026 Bolivian regional elections|March 2026 elections]].<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 77 }}</ref>
+
+Trinidad has a municipal council with eleven seats, as do all department capitals and municipalities with populations over 75,000.<ref>{{Cite news| title = A más población, los municipios tienen más concejales, según la ley| work = Los Tiempos| access-date = 2026-06-19| date = 2026-02-08| url = https://www.lostiempos.com/actualidad/pais/20260208/mas-poblacion-municipios-tienen-mas-concejales-ley}}</ref>
+
+{| class="wikitable"
+! Seat !! Type !! Name !! Party / Political Organization
+|-
+| rowspan="2" | 1 || Member || Fernando Aponte Larach || rowspan="2" | [[Patria Alliance|Patria Alliance (Unity for the Homeland) (PATRIA-UNIDOS)]]
+|-
+| Alternate || ''Sarahí Valenzuela Paz''
+|-
+| rowspan="2" | 2 || Member || Alexandra Nicole Badany Eggers || rowspan="2" | [[Patria Alliance|Patria Alliance (Unity for the Homeland) (PATRIA-UNIDOS)]]
+|-
+| Alternate || ''Carlos Raúl Salazar Gutiérrez''
+|-
+| rowspan="2" | 3 || Member || Hugo Alejandro Yáñez Ruiz || rowspan="2" | [[Patria Alliance|Patria Alliance (Unity for the Homeland) (PATRIA-UNIDOS)]]
+|-
+| Alternate || ''Angélica Beatriz Ledezma Vacamedrano''
+|-
+| rowspan="2" | 4 || Member || María Elena Callaú Zabala || rowspan="2" | [[Patria Alliance|Patria Alliance (Unity for the Homeland) (PATRIA-UNIDOS)]]
+|-
+| Alternate || ''Jhonny Melgar Yépez''
+|-
+| rowspan="2" | 5 || Member || Pablo Naggib Zeitun Greminger || rowspan="2" | [[Patria Alliance|Patria Alliance (Unity for the Homeland) (PATRIA-UNIDOS)]]
+|-
+| Alternate || ''Mithzu Ximena Delgado Quiroz''
+|-
+| rowspan="2" | 6 || Member || Arnoldo Sebastián Méndez Abuawad || rowspan="2" | [[Revolutionary_Nationalist_Movement|Revolutionary Nationalist Movement (MNR)]]
+|-
+| Alternate || ''Hilda Maitane Arias''
+|-
+| rowspan="2" | 7 || Member || María Fernanda Castro Castro || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Roger Alejandro Durán Ferrier''
+|-
+| rowspan="2" | 8 || Member || Kenneth Mauricio Ávila Leite || rowspan="2" | [[United for the Peoples Alliance|United by the People (A-UPP)]]
+|-
+| Alternate || ''Adela Vásquez Mosqueira''
+|-
+| rowspan="2" | 9 || Member || Miguel Humberto Coelho Chávez || rowspan="2" | Despierta
+|-
+| Alternate || ''Becky Rocha Gutiérrez''
+|-
+| rowspan="2" | 10 || Member || Yessica Prisila Dantes Escalante || rowspan="2" | Despierta
+|-
+| Alternate || ''José Esteban Calderón Gutiérrez''
+|-
+| rowspan="2" | 11 || Member || Jean Karla Molina Herrera || rowspan="2" | Strength and Hope (TUFE)
+|-
+| Alternate || ''Gueiser Gustavo Chávez Araujo''
+|-
+|colspan="4"|'''Source:''' Supreme Electoral Tribunal.<ref>{{Cite report| publisher = Órgano Electoral Plurinacional| last1 = Órgano Electoral Plurinacional| last2 = Tribunal Supremo Electoral| title = Publicación de resultados Elecciones Subnacionales 2026: Elección de Autoridades Políticas Departamentales Regionales y Municipales 2026 (Primera y Segunda Vuelta Electoral)| series = Separata de información pública| date = 2026-04-23 | page = 77 }}</ref>
+|}
+
+==Population==
+{| class="wikitable"
+|+ Population in Recent Censuses
+|-
+! 1992<ref>{{Cite| last = Instituto Nacional de Estadística| title = CENSO NACIONAL DE POBLACIÓN Y VIVIENDA 1992: Ficha Municipal| access-date = 2026-06-22| date = 2018-12-17| url = https://anda.ine.gob.bo/index.php/catalog/47}}</ref> !! 2001 !! 2012 !! 2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|-
+|| 60,953 || 79,963 || 106,596
+|| 128,589
+|}
+
+{{Population pyramid
+|title=
+|year=2024<ref>{{Cite| last = Instituto Nacional de Estadística| title = Población censada e indicadores demográficos: Tabulados por Municipio/TIOC| date = 2025| url = https://nube.ine.gob.bo/index.php/s/0OrfPjzMB16fATQ/download}}</ref>
+|m0=4.1 |m5=5.3 |m10=5.5 |m15=5.2 |m20=4.9 |m25=4.4 |m30=4.1 |m35=3.6 |m40=3.2 |m45=2.5 |m50=2 |m55=1.6 |m60=1.4 |m65=1.1 |m70=0.7 |m75=0.4 |m80=0.2 |m85=0.2 |f0=3.7 |f5=5.1 |f10=5.3 |f15=5 |f20=4.7 |f25=4.6 |f30=4.3 |f35=3.6 |f40=3.2 |f45=2.4 |f50=2 |f55=1.6 |f60=1.4 |f65=1 |f70=0.7 |f75=0.5 |f80=0.3 |f85=0.2
+|mmax=5.5 |fmax=5.5
+}}
+
+==Languages and Indigenous identification==
+{| class="wikitable"
+|+ Ethnic identification (2024)
+! Group !! Population !! %
+|-
+| Mojeño Trinitario || 6,307 || 4.9%
+|-
+| Trinitario || 2,129 || 1.7%
+|-
+| Mojeño || 1,698 || 1.3%
+|-
+| Aymara || 1,684 || 1.3%
+|-
+| Campesino || 1,360 || 1.1%
+|-
+|colspan="3"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Autoidentificación con alguna nación pueblo indígena originario campesino y afroboliviano: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/Mu3eStaUZfi97Vp/download| date = 2025}}</ref>
+|}
+
+{| class="wikitable"
+|+ Languages spoken
+! Language !! 2024 speakers !! 2024 % !! 2012 speakers !! 2012 %
+|-
+| Spanish || 113,035 || 87.9% || 64,430 || 60.4%
+|-
+| Quechua || 1,904 || 1.5% || 2,074 || 1.9%
+|-
+| Aymara || 1,546 || 1.2% || 1,912 || 1.8%
+|-
+| Mojeno Trinitario || 1,344 || 1.0% || 1,390 || 1.3%
+|-
+|colspan="5"|'''Source:''' 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Idioma en segundo orden de uso, idioma en tercer orden de uso e idiomas hablados (independientemente del orden de uso) de la población de 6 o más años de edad: Tabulados por Municipio/TIOC| url = https://nube.ine.gob.bo/index.php/s/BSHb8IVQGA997Pv/download| date = 2025}}</ref>
+|}
+
+== Communities ==
+The following communities are located within the municipality:<ref>{{Cite| last = Instituto Nacional de Estadística| title = Clasificación de Ubicación Geográfica a Nivel Comunidad| date = 2013-01-01 | url = https://anda.ine.gob.bo/index.php/catalog/71/download/716 }}</ref>
+{{div col|colwidth=18em}}
+* Trinidad
+* Puerto Ballivian
+* Puerto Barador
+* Casarabe
+* Villa Victoria
+* San Carlos
+* El Cerrito
+* Ibiato
+* San Juan de Agua Dulce
+* Loma Suarez
+* Puerto Almacen
+* Puerto Geralda
+* Los Puentes
+* Loma Suarez - Dispersa
+* Mangalito
+* Casarabe - Dispersa
+* Trinidad - Disperso
+{{div col end}}
+
+{| class="wikitable"
+|+ Trinidad Municipality: Poverty and Basic Service Access
+|-
+! align=left | Location !! colspan=3 | Poverty (NBI) !! colspan=3 | Lack of Water Access !! colspan=3 | Lack of Sanitation Access
+|-
+! align=left | !! 2012 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Trinidad''' || {{shade|color=red|38}}% || {{shade|color=red|29}}% || {{Decrease}} -9% || {{shade|color=blue|44}}% || {{shade|color=blue|41}}% || {{Decrease}} -3% || {{shade|color=green|95}}% || {{shade|color=green|68}}% || {{Decrease}} -27%
+|-
+| align=left | Beni || {{shade|color=red|56}}% || {{shade|color=red|44}}% || {{Decrease}} -13% || {{shade|color=blue|58}}% || {{shade|color=blue|43}}% || {{Decrease}} -14% || {{shade|color=green|80}}% || {{shade|color=green|58}}% || {{Decrease}} -22%
+|-
+| align=left | Bolivia || {{shade|color=red|45}}% || {{shade|color=red|30}}% || {{Decrease}} -15% || {{shade|color=blue|27}}% || {{shade|color=blue|13}}% || {{Decrease}} -14% || {{shade|color=green|59}}% || {{shade|color=green|36}}% || {{Decrease}} -22%
+|-
+|colspan="10"|NBI indicates a Unsatisfied Basic Needs definition for poverty. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Pobreza: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/KQSoTrfdRQ5jldM/download}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Servicios Básicos: Tabulados por Municipio/TIOC| access-date = 2026-07-22| date = 2025| url = https://nube.ine.gob.bo/index.php/s/dEJeTU4j0czYIdG/download}}</ref>
+|}
+
+{| class="wikitable"
+|+ Trinidad Municipality: Household Equipment Ownership
+|-
+! align=left | Location !! colspan=3 | Television !! colspan=3 | Telephone (fixed or cellular) !! colspan=3 | Motor Vehicle
+|-
+! align=left | !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change !! 2001 !! 2024 !! Change
+|-
+| align=left | '''Trinidad''' || {{shade|color=blue|71}}% || {{shade|color=blue|75}}% || {{Increase}} +4% || {{shade|color=green|35}}% || {{shade|color=green|93}}% || {{Increase}} +58% || {{shade|color=red|12}}% || {{shade|color=red|19}}% || {{Increase}} +7%
+|-
+| align=left | Beni || {{shade|color=blue|47}}% || {{shade|color=blue|59}}% || {{Increase}} +12% || {{shade|color=green|16}}% || {{shade|color=green|85}}% || {{Increase}} +69% || {{shade|color=red|6}}% || {{shade|color=red|14}}% || {{Increase}} +8%
+|-
+| align=left | Bolivia || {{shade|color=blue|54}}% || {{shade|color=blue|71}}% || {{Increase}} +17% || {{shade|color=green|23}}% || {{shade|color=green|91}}% || {{Increase}} +68% || {{shade|color=red|13}}% || {{shade|color=red|30}}% || {{Increase}} +18%
+|-
+|colspan="10"|Percentages are of households. '''Source:''' [[National Institute of Statistics of Bolivia|INE Bolivia]], 2024 Bolivian Census<ref>{{Cite| last = Instituto Nacional de Estadística| title = Tecnologías de Información y Comunicación: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}<br/>{{Cite| last = Instituto Nacional de Estadística| title = Equipamiento del Hogar: Tabulados por Municipio/TIOC| access-date = 2026-11-21| date = 2025| url = https://cpv2024.ine.gob.bo/index.php/tabulados-sobre-la-tematica-pobreza/}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+
+==External links==
+{{Commons category|Trinidad Municipality}}
+
